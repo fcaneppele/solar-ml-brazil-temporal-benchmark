@@ -11,14 +11,10 @@ authors:
     orcid: "https://orcid.org/0000-0003-4498-8682"
     affiliation: "University of São Paulo (USP)"
     email: caneppele@usp.br
-  - family-names: "Dal Pai"
-    given-names: "Alexandre"
-    orcid: "https://orcid.org/0000-0002-1283-901X"
-    affiliation: "São Paulo State University (UNESP)"
   - family-names: "Tieghi"
     given-names: "Camila Piacitelli"
     orcid: "https://orcid.org/0000-0001-8060-5373"
-    affiliation: "University of São Paulo (USP)"
+    affiliation: "Faculdade de Tecnologia de Botucatu (FATEC Botucatu)"
   - family-names: "Nogueira"
     given-names: "Carlos Eduardo Camargo"
     orcid: "https://orcid.org/0000-0003-3886-9118"
@@ -42,7 +38,7 @@ authors:
   - family-names: "Godinho"
     given-names: "Emmanuel Zullo"
     orcid: "https://orcid.org/0000-0001-5281-6608"
-    affiliation: "University of São Paulo (USP)"
+    affiliation: "Pontifical Catholic University of Rio de Janeiro (PUC-Rio)"
 keywords:
   - solar energy
   - solar radiation
