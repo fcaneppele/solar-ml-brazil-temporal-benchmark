@@ -4,7 +4,7 @@
 
 Code, data and results accompanying the manuscript
 
-> F. de L. Caneppele, A. Dal Pai, C. P. Tieghi, C. E. C. Nogueira, J. A. C. Siqueira, M. M. Frigo, M. V. C. Calça, D. C. Malagueta, and E. Z. Godinho, "Predictor Information Content Versus Algorithm Choice in Machine Learning Estimation of Daily Solar Energy: A Temporally Validated Benchmark for Ten Brazilian Cities," submitted to *IEEE Access*, 2026.
+> F. de L. Caneppele, C. P. Tieghi, C. E. C. Nogueira, J. A. C. Siqueira, M. M. Frigo, M. V. C. Calça, D. C. Malagueta, and E. Z. Godinho, "Predictor Information Content Versus Algorithm Choice in Machine Learning Estimation of Daily Solar Energy: A Temporally Validated Benchmark for Ten Brazilian Cities," submitted to *IEEE Access*, 2026.
 
 The study benchmarks six regression models across three nested predictor sets for daily all-sky solar energy at ten Brazilian state capitals, using NASA/POWER data:
 
@@ -92,7 +92,7 @@ National Council for Scientific and Technological Development (CNPq), Brazil —
 
 ## Authors
 
-Fernando de Lima Caneppele (USP, corresponding), Alexandre Dal Pai (UNESP), Camila Piacitelli Tieghi (USP), Carlos Eduardo Camargo Nogueira (UNIOESTE), Jair Antonio Cruz Siqueira (UNIOESTE), Murilo Miceno Frigo (IFMS), Marcus Vinícius Contes Calça (SENAI-SP), Diego Cunha Malagueta (UFRJ) and Emmanuel Zullo Godinho (USP).
+Fernando de Lima Caneppele (USP, corresponding), Camila Piacitelli Tieghi (FATEC Botucatu), Carlos Eduardo Camargo Nogueira (UNIOESTE), Jair Antonio Cruz Siqueira (UNIOESTE), Murilo Miceno Frigo (IFMS), Marcus Vinícius Contes Calça (SENAI-SP), Diego Cunha Malagueta (UFRJ) and Emmanuel Zullo Godinho (PUC-Rio).
 
 ## Contact
 
