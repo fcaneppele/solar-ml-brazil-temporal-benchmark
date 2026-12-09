@@ -270,7 +270,7 @@ def main():
         pr.append(pd.DataFrame({"date": ser.index, "City": city, "FeatureSet": fs, "Model": model,
                                 "TestYear": ty, "value": ser.values}))
     pd.concat(pr).to_csv(f"{OUT}/daily_predictions.csv.gz", index=False, float_format="%.5f",
-                         compression={"method": "gzip", "mtime": 0})  # v1.1.0: byte-reproducible archive
+                         compression={"method": "gzip", "mtime": 0})  # v1.1.0: fixed gzip header (values may differ by 1e-5 between runs, see CHANGELOG)
     print(f"DONE in {time.time() - t0:.0f}s")
 
 

@@ -357,6 +357,33 @@ R("biaspct.mbe.min", aff.MBE.min(), "smallest MBE in that set", "results_all.csv
 w("\nBias as share of mean test-year H (F1, MBE >= 0.3):\n" +
   aff[["City", "TestYear", "MBE", "pct"]].round(3).to_string())
 
+# ---- v1.1.1: numbers added in the revised manuscript (R3 consolidation)
+import inspect
+from sklearn.model_selection import TimeSeriesSplit
+xx = r.assign(sk=100 * r.Skill_vs_Climatology)
+x01 = xx[xx.FeatureSet.isin(["F0", "F1"])]
+tot01 = ((x01.sk - x01.sk.mean()) ** 2).sum()
+e01 = {f: ((x01.groupby(f).sk.transform("mean") - x01.sk.mean()) ** 2).sum() / tot01
+       for f in ["FeatureSet", "Model", "City", "TestYear"]}
+for f, v_ in e01.items():
+    R(f"eta2.F0F1.{f}", 100 * v_, "eta2 (%), F0 and F1 only", "results_all.csv (240 runs)")
+R("eta2.F0F1.interactions", 100 * (1 - sum(e01.values())), "interactions (%), F0 and F1 only", "results_all.csv (240 runs)")
+R("eta2.F0F1.nruns", len(x01), "runs with F0 or F1", "results_all.csv")
+for ty in pipe.TEST_YEARS:
+    f0y = sel[(sel.FeatureSet == "F0") & (sel.TestYear == ty)].set_index("City")
+    R(f"f0.SS.Recife.rank.{ty}", int(f0y.Skill_vs_Climatology.rank(ascending=False)["Recife"]),
+      "rank of Recife F0 skill among 10 sites (1 = highest)", "results_all.csv[is_selected]")
+    d_ = dm[(dm.City == "Recife") & (dm.FeatureSet == "F0") & (dm.TestYear == ty) & dm.is_selected
+            & (dm.Reference == "clim")].iloc[0]
+    R(f"dm.Recife.F0.{ty}.p_raw", d_.p_value, "DM p-value vs climatology, unadjusted", "diebold_mariano.csv")
+    R(f"dm.Recife.F0.{ty}.p_holm", d_.p_holm_selected, "DM p-value vs climatology, Holm", "diebold_mariano.csv")
+mb = sel.pivot_table(index=["City", "TestYear"], columns="FeatureSet", values="MBE").xs(2025, level=1)
+R("mbe.F1gtF0.2025", int((mb.F1 > mb.F0).sum()), "sites with F1 MBE above F0 MBE, 2025", "results_all.csv[is_selected]")
+R("design.hln_h", inspect.signature(pipe.dm_test).parameters["h"].default, "HLN horizon h", "01_run_pipeline.dm_test")
+first_tr = len(next(iter(TimeSeriesSplit(n_splits=4).split(np.arange(int(raw[CITY[0]].index.year.isin(pipe.TRAIN_YEARS).sum())))))[0])
+R("design.cv_first_train", first_tr, "days used to fit the first CV fold", "01_run_pipeline (TimeSeriesSplit(4))")
+R("bshare.top.n", len(top), "number of site-years with squared-bias share >= 17.5%", "results_all.csv[is_selected]")
+
 pd.DataFrame(rows).to_csv(f"{T}/paper_numbers.csv", index=False, float_format="%.10g")
 open(f"{T}/paper_statistics.txt", "w", encoding="utf-8").write("\n".join(out) + "\n")
 print("\n".join(out))

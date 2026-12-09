@@ -897,3 +897,19 @@ nrmse.F1.max,24.72945,F1 nRMSE max (%),results_all.csv[is_selected]
 biaspct.min,5.956442842970669,"MBE / mean test H (%), F1 MBE >= 0.3",results_all + data/raw
 biaspct.max,12.137827382355542,"MBE / mean test H (%), F1 MBE >= 0.3",results_all + data/raw
 biaspct.mbe.min,0.30813,smallest MBE in that set,results_all.csv[is_selected]
+eta2.F0F1.FeatureSet,41.145950110199806,"eta2 (%), F0 and F1 only",results_all.csv (240 runs)
+eta2.F0F1.Model,7.167555762542811,"eta2 (%), F0 and F1 only",results_all.csv (240 runs)
+eta2.F0F1.City,21.000997174228058,"eta2 (%), F0 and F1 only",results_all.csv (240 runs)
+eta2.F0F1.TestYear,0.13579025736952396,"eta2 (%), F0 and F1 only",results_all.csv (240 runs)
+eta2.F0F1.interactions,30.549706695659808,"interactions (%), F0 and F1 only",results_all.csv (240 runs)
+eta2.F0F1.nruns,240.0,runs with F0 or F1,results_all.csv
+f0.SS.Recife.rank.2024,8.0,rank of Recife F0 skill among 10 sites (1 = highest),results_all.csv[is_selected]
+dm.Recife.F0.2024.p_raw,0.13009,"DM p-value vs climatology, unadjusted",diebold_mariano.csv
+dm.Recife.F0.2024.p_holm,0.42485,"DM p-value vs climatology, Holm",diebold_mariano.csv
+f0.SS.Recife.rank.2025,3.0,rank of Recife F0 skill among 10 sites (1 = highest),results_all.csv[is_selected]
+dm.Recife.F0.2025.p_raw,0.00502,"DM p-value vs climatology, unadjusted",diebold_mariano.csv
+dm.Recife.F0.2025.p_holm,0.05022,"DM p-value vs climatology, Holm",diebold_mariano.csv
+mbe.F1gtF0.2025,7.0,"sites with F1 MBE above F0 MBE, 2025",results_all.csv[is_selected]
+design.hln_h,1.0,HLN horizon h,01_run_pipeline.dm_test
+design.cv_first_train,293.0,days used to fit the first CV fold,01_run_pipeline (TimeSeriesSplit(4))
+bshare.top.n,6.0,number of site-years with squared-bias share >= 17.5%,results_all.csv[is_selected]
