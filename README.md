@@ -22,7 +22,7 @@ data/raw/                       NASA/POWER daily point data, 10 cities, 2020-01-
 src/00_download_power_data.py   (optional) re-download the data from the POWER API; --check compares with data/raw/
 src/01_run_pipeline.py          training, tuning, ex-ante selection, test metrics, DM tests, importance, shift diagnostics
 src/02_make_result_figures.py   Figs. 2, 4, 5, 6, 7, 8 and supplementary Figs. S1–S2
-src/03_make_map.py              Fig. 1 (downloads Natural Earth boundaries on first run)
+src/03_make_map.py              Fig. 1 (downloads Natural Earth boundaries, pinned commit, on first run)
 src/04_make_workflow_figure.py  Fig. 3
 src/05_make_supplementary.py    supplementary workbook (Tables S1–S5)
 src/06_paper_statistics.py      every number quoted in the text, tables and captions (paper_statistics.txt, paper_numbers.csv)
@@ -36,7 +36,7 @@ The legacy Colab notebook of the first version of the pipeline (random hold-out 
 
 ## Reproducing the results
 
-Requires Python ≥ 3.10. The versions used for the v1.1.0 verification are pinned in `requirements-lock.txt`.
+Requires Python ≥ 3.10. The versions used for the v1.1.0/v1.1.1 verification are pinned in `requirements-lock.txt`.
 
 ```bash
 pip install -r requirements.txt        # or: pip install -r requirements-lock.txt
@@ -49,7 +49,7 @@ python src/05_make_supplementary.py
 python src/06_paper_statistics.py
 ```
 
-All scripts use paths relative to the repository root, so they can be run from any folder. The random seed is fixed at 42. The pipeline is deterministic: two independent executions in clean environments reproduced every cell of the stored result tables at the published precision (five decimals), and the daily predictions of two runs differed by less than 10⁻¹⁴ kWh·m⁻²·day⁻¹ (floating-point summation order in the random forest).
+All scripts use paths relative to the repository root, so they can be run from any folder. The random seed is fixed at 42. The pipeline is deterministic: two independent executions in clean environments reproduced every cell of the stored result tables at the published precision (five decimals), and the daily predictions of two runs differed by less than 10⁻¹⁴ kWh·m⁻²·day⁻¹ (floating-point summation order in the random forest). Because `daily_predictions.csv.gz` stores five decimals, a few random-forest values whose full-precision difference straddles a rounding boundary can differ by 10⁻⁵ between runs (six of 197,370 in the v1.1.0 checks); the compressed file is therefore not byte-identical across runs.
 
 The PNG files in `results/figures/` are the files printed in the paper. Re-running the figure scripts on another platform reproduces the same content; text placement may differ by a few pixels because font rasterization depends on the platform.
 

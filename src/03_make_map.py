@@ -4,25 +4,27 @@ ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)  # all paths below are relative to the repository root
 import urllib.request
 NE = "data/external/naturalearth"
+NE_COMMIT = "ca96624a56bd078437bca8184e78163e5039ad19"  # natural-earth-vector master on 2026-12-09 (same files as used for the paper)
 os.makedirs(NE, exist_ok=True)
 for base in ["ne_50m_admin_0_countries", "ne_50m_admin_1_states_provinces"]:
     for ext in ["shp", "shx", "dbf", "prj"]:
         fn = f"{NE}/{base}.{ext}"
-        if not os.path.exists(fn):  # Natural Earth (public domain), mirrored on GitHub
-            urllib.request.urlretrieve(f"https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/50m_cultural/{base}.{ext}", fn)
+        if not os.path.exists(fn):  # Natural Earth (public domain), mirrored on GitHub; v1.1.1: pinned commit
+            urllib.request.urlretrieve(f"https://raw.githubusercontent.com/nvkelso/natural-earth-vector/{NE_COMMIT}/50m_cultural/{base}.{ext}", fn)
 import geopandas as gpd, matplotlib.pyplot as plt, os
 from matplotlib.lines import Line2D
 os.makedirs("results/figures", exist_ok=True)
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "savefig.dpi": 600})
 CITIES = {  # name: (lat, lon, region, Koppen, label offset)
-    "Manaus": (-3.119, -60.022, "North", "Am", (0.6, 0.6)),
+    # Koppen = class of the Alvares et al. (2013) raster at the site coordinate (checked 2026-12-09)
+    "Manaus": (-3.119, -60.022, "North", "Af", (0.6, 0.6)),
     "Fortaleza": (-3.732, -38.527, "Northeast", "As", (-0.8, 0.9)),
     "Recife": (-8.054, -34.881, "Northeast", "Am", (-0.8, -1.6)),
-    "Brasília": (-15.794, -47.882, "Center-West", "Aw", (0.7, 0.4)),
+    "Brasília": (-15.794, -47.882, "Center-West", "Cwa", (0.7, 0.4)),
     "Cuiabá": (-15.601, -56.097, "Center-West", "Aw", (-0.8, 0.7)),
-    "Belo Horizonte": (-19.917, -43.935, "Southeast", "Cwa", (0.6, 0.4)),
-    "Rio de Janeiro": (-22.907, -43.173, "Southeast", "Aw", (0.7, -1.2)),
-    "São Paulo": (-23.550, -46.633, "Southeast", "Cfa", (-0.8, 0.5)),
+    "Belo Horizonte": (-19.917, -43.935, "Southeast", "Cwb", (0.6, 0.4)),
+    "Rio de Janeiro": (-22.907, -43.173, "Southeast", "Am", (0.7, -1.2)),
+    "São Paulo": (-23.550, -46.633, "Southeast", "Cfb", (-0.8, 0.5)),
     "Curitiba": (-25.428, -49.273, "South", "Cfb", (-0.8, -0.4)),
     "Porto Alegre": (-30.035, -51.218, "South", "Cfa", (0.8, -0.8)),
 }

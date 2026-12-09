@@ -16,6 +16,7 @@ Usage (from any folder):
 
 Each run appends the retrieval date and the POWER API version to <outdir>/retrieval_log.csv.
 v1.1.0: replaces src/00_download_power.py of v1.0.0 (same request; adds --outdir, --check and the log).
+v1.1.1: --check also requires identical dates and columns and exits with status 1 if anything differs.
 """
 from pathlib import Path
 import argparse
@@ -91,11 +92,22 @@ def main():
             fn = f"{city.replace(' ', '_')}.csv"
             old = pd.read_csv(f"data/raw/{fn}", index_col=0, parse_dates=True)
             new = pd.read_csv(f"{outdir}/{fn}", index_col=0, parse_dates=True)
-            diff = (new[PARAMS] - old[PARAMS]).abs().max()
+            same_dates = new.index.equals(old.index)
+            same_cols = list(new.columns) == list(old.columns)
+            if same_dates and same_cols:
+                diff = (new[PARAMS] - old[PARAMS]).abs().max()
+            else:  # v1.1.1: different dates or columns are reported, never aligned silently
+                diff = pd.Series(float("nan"), index=PARAMS)
+            diff["same_dates"], diff["same_columns"] = same_dates, same_cols
+            diff["n_missing_new"] = int(new[PARAMS].isna().sum().sum())
             rows.append(diff.rename(city))
         rep = pd.DataFrame(rows)
         print(rep.to_string())
         rep.to_csv(f"{outdir}/check_vs_data_raw.csv")
+        ok = bool(rep.same_dates.all() and rep.same_columns.all() and (rep[PARAMS].fillna(1) == 0).all().all())
+        print("\nIDENTICAL to data/raw" if ok else "\nDIFFERENT from data/raw (see check_vs_data_raw.csv)")
+        if not ok:
+            raise SystemExit(1)
 
 
 if __name__ == "__main__":

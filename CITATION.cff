@@ -8,7 +8,7 @@ abstract: >-
   Scientific and Technological Development (CNPq), Brazil, Grant 401718/2023-9 (CNPq/MCTI Call
   No. 10/2023, Category A, Emerging Groups).
 type: software
-version: 1.1.0
+version: 1.1.1
 date-released: 2026-12-09
 license: MIT
 repository-code: "https://github.com/fcaneppele/solar-ml-brazil-temporal-benchmark"
