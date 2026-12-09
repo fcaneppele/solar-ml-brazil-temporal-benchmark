@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Fernando de Lima Caneppele, Alexandre Dal Pai, Camila Piacitelli Tieghi,
+Copyright (c) 2026 Fernando de Lima Caneppele, Camila Piacitelli Tieghi,
 Carlos Eduardo Camargo Nogueira, Jair Antonio Cruz Siqueira, Murilo Miceno Frigo,
 Marcus Vinícius Contes Calça, Diego Cunha Malagueta and Emmanuel Zullo Godinho
 
@@ -23,6 +23,8 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---------------------------------------------------------------------------
+Scope: this MIT License covers the code in src/.
 Results and figures in results/ are licensed under the Creative Commons
-Attribution 4.0 International License (CC BY 4.0):
-https://creativecommons.org/licenses/by/4.0/
+Attribution 4.0 International License (CC BY 4.0); see results/LICENSE.
+The NASA/POWER data in data/raw/ are redistributed under NASA's open data
+policy (https://power.larc.nasa.gov); please acknowledge the POWER Project.

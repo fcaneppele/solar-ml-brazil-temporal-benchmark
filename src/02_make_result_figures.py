@@ -136,19 +136,34 @@ fig.tight_layout(); fig.savefig(f"{F}/Fig8_importance.png", bbox_inches="tight")
 # ---------- Fig 8: covariate shift vs bias ----------
 s1 = sel[sel.FeatureSet == "F1"][["City", "TestYear", "MBE", "MBE_Climatology"]].merge(shift, on=["City", "TestYear"])
 s1.to_csv(f"{O}/shift_vs_bias_F1.csv", index=False, float_format="%.4f")
+# v1.1.0: label offsets (points) and alignment chosen so that no label overlaps another label, a marker,
+# the fitted line or the Pearson annotation; all other labels use the default (2, 2, "left")
+LOFF = {("d_RH2M", "Brasilia", 2025): (0, -6, "center"), ("d_RH2M", "Manaus", 2025): (2, -4, "left"),
+        ("d_RH2M", "Curitiba", 2025): (-3, 3, "right"), ("d_RH2M", "Rio de Janeiro", 2025): (2, -4, "left"),
+        ("d_RH2M", "Recife", 2025): (-3, 2, "right"), ("d_RH2M", "Fortaleza", 2025): (4, 0, "left"),
+        ("d_DTR", "Sao Paulo", 2025): (-3, 2, "right"), ("d_DTR", "Cuiaba", 2024): (-3, 2, "right"),
+        ("d_DTR", "Curitiba", 2024): (-4, 0, "right"), ("d_DTR", "Curitiba", 2025): (2, 4, "left"),
+        ("d_DTR", "Manaus", 2024): (-3, 2, "right"), ("d_DTR", "Fortaleza", 2024): (-3, 2, "right"),
+        ("d_RH2M", "Brasilia", 2024): (3, -3, "left"),
+        ("d_DTR", "Recife", 2025): (3, 2, "left"), ("d_DTR", "Fortaleza", 2025): (-4, 0, "right")}
 fig, axes = plt.subplots(1, 2, figsize=(7.16, 2.6))
 for ax, v, xl in zip(axes, ["d_RH2M", "d_DTR"], ["Test − training mean RH2M (percentage points)", "Test − training mean DTR (°C)"]):
     for y, mk in [(2024, "o"), (2025, "s")]:
         t = s1[s1.TestYear == y]
         ax.scatter(t[v], t.MBE, marker=mk, s=16, c="#d8573b" if y == 2024 else "#3b7dd8", label=str(y), zorder=3)
         for _, r in t.iterrows():
-            ax.annotate(lab(r.City), (r[v], r.MBE), fontsize=4.6, xytext=(2, 2), textcoords="offset points")
+            dx, dy, ha = LOFF.get((v, r.City, y), (2, 2, "left"))
+            ax.annotate(lab(r.City), (r[v], r.MBE), fontsize=4.6, xytext=(dx, dy), textcoords="offset points",
+                        ha=ha, va="bottom" if dy > 0 else ("top" if dy < 0 else "center"), zorder=2.5,
+                        bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.75))
     rr = np.corrcoef(s1[v], s1.MBE)[0, 1]
     b = np.polyfit(s1[v], s1.MBE, 1); xx = np.linspace(s1[v].min(), s1[v].max(), 10)
     ax.plot(xx, np.polyval(b, xx), color="#555555", lw=0.7, ls="--")
     ax.axhline(0, color="k", lw=0.5); ax.axvline(0, color="k", lw=0.5)
     ax.set_xlabel(xl, fontsize=6.5); ax.set_ylabel("MBE of F1 model (kWh m$^{-2}$ day$^{-1}$)", fontsize=6.5)
-    ax.text(0.98, 0.97, f"Pearson r = {rr:.2f} (n = 20)", transform=ax.transAxes, ha="right", va="top", fontsize=6)
+    px, pha = (0.98, "right") if v == "d_RH2M" else (0.03, "left")  # v1.1.0: right panel, upper-left corner
+    ax.text(px, 0.97, f"Pearson r = {rr:.2f} (n = 20)", transform=ax.transAxes, ha=pha, va="top", fontsize=6,
+            zorder=2.5, bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.85))
 axes[0].legend(fontsize=6, frameon=False, loc="lower left")
 fig.tight_layout(); fig.savefig(f"{F}/Fig7_shift_bias.png", bbox_inches="tight"); plt.close(fig)
 print("figs ok")

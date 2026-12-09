@@ -1,47 +1,66 @@
+== Table I: training period 2020-2023 ==
+                   lat     lon      H     SD    mlo    mhi     KT   cloud  mrange     dd
+Manaus          -3.119 -60.022  4.659  1.195  4.242  5.396  0.470  74.946   1.154  1.141
+Fortaleza       -3.732 -38.527  5.747  1.191  4.944  6.763  0.578  57.605   1.820  0.779
+Recife          -8.054 -34.881  6.000  1.142  4.586  6.880  0.605  44.078   2.294  0.688
+Brasilia       -15.794 -47.882  5.604  1.188  4.942  6.256  0.591  52.734   1.314  0.713
+Cuiaba         -15.601 -56.097  5.422  1.244  4.434  6.154  0.570  56.871   1.720  0.858
+Belo Horizonte -19.917 -43.935  5.088  1.376  4.149  5.821  0.547  55.396   1.672  0.834
+Rio de Janeiro -22.907 -43.173  4.627  1.636  3.401  5.734  0.506  62.146   2.333  1.022
+Sao Paulo      -23.550 -46.633  4.612  1.585  3.245  5.821  0.508  61.511   2.576  0.991
+Curitiba       -25.428 -49.273  4.402  1.841  2.777  5.910  0.488  66.324   3.133  1.117
+Porto Alegre   -30.035 -51.218  4.624  2.205  2.342  6.785  0.523  55.849   4.443  1.288
+
+== Spearman (training) ==
+                  T2M    DTR   RH2M   WS2M     PS  PRECTOTCORR  TOA_SW_DWN  CLOUD_AMT
+Manaus          0.460  0.523 -0.448  0.327 -0.127       -0.600      -0.039     -0.780
+Fortaleza       0.378  0.652 -0.705  0.579 -0.007       -0.672       0.249     -0.759
+Recife          0.525  0.768 -0.802  0.010 -0.378       -0.723       0.691     -0.538
+Brasilia        0.423  0.367 -0.343  0.063 -0.060       -0.308       0.203     -0.476
+Cuiaba          0.373  0.194 -0.163 -0.041 -0.283       -0.115       0.337     -0.365
+Belo Horizonte  0.505  0.242 -0.209 -0.171 -0.242       -0.173       0.381     -0.422
+Rio de Janeiro  0.547  0.499 -0.172 -0.352 -0.386       -0.301       0.389     -0.554
+Sao Paulo       0.512  0.453 -0.457 -0.154 -0.290       -0.305       0.440     -0.542
+Curitiba        0.514  0.575 -0.679 -0.099 -0.273       -0.347       0.502     -0.603
+Porto Alegre    0.476  0.506 -0.661  0.095 -0.138       -0.479       0.693     -0.676
+
 == Mean of the selected model per predictor set and test year ==
-                        R2  nRMSE_%    MBE  Skill_vs_Climatology  Skill_vs_Persistence
-FeatureSet TestYear                                                                   
-F0         2024      0.386   22.527  0.353                 0.140                 0.162
-           2025      0.463   21.371  0.175                 0.157                 0.171
-F1         2024      0.559   18.598  0.276                 0.272                 0.296
-           2025      0.591   18.027  0.245                 0.275                 0.289
-F2         2024      0.788   12.880  0.180                 0.497                 0.516
-           2025      0.825   11.736  0.111                 0.525                 0.537
+                         R2  nRMSE_%     MBE  Skill_vs_Climatology  Skill_vs_Persistence
+FeatureSet TestYear                                                                     
+F0         2024      0.3862  22.5267  0.3534                0.1399                0.1618
+           2025      0.4626  21.3712  0.1751                0.1565                0.1713
+F1         2024      0.5586  18.5981  0.2765                0.2720                0.2963
+           2025      0.5910  18.0274  0.2452                0.2748                0.2889
+F2         2024      0.7884  12.8803  0.1796                0.4966                0.5156
+           2025      0.8247  11.7362  0.1113                0.5255                0.5371
 
-Median skill gain F0->F1: 13.4 pp; F1->F2: 23.9 pp
-Skill gain F0->F1 (pp) by site and year:
-TestYear        2024  2025
-City                      
-Belo Horizonte  16.9  10.1
-Brasilia        16.4  13.3
-Cuiaba          14.6   9.0
-Curitiba        19.2  14.7
-Fortaleza        2.0   3.7
-Manaus           0.1   3.1
-Porto Alegre    24.3  31.4
-Recife           8.1   6.6
-Rio de Janeiro  16.9  16.1
-Sao Paulo       13.6  10.2
+Median skill gain F0->F1: 13.45 pp; F1->F2: 23.91 pp
+Skill gain F0->F1 (pp):
+TestYear         2024   2025
+City                        
+Belo Horizonte  16.91  10.15
+Brasilia        16.36  13.30
+Cuiaba          14.64   8.98
+Curitiba        19.23  14.72
+Fortaleza        1.98   3.68
+Manaus           0.10   3.07
+Porto Alegre    24.29  31.39
+Recife           8.11   6.65
+Rio de Janeiro  16.89  16.08
+Sao Paulo       13.59  10.24
 
-== Variance decomposition of skill (main effects, balanced design) ==
-eta2 FeatureSet: 0.778
-eta2 Model: 0.031
-eta2 City: 0.088
-eta2 TestYear: 0.003
+== Variance decomposition (%) ==
+{'FeatureSet': np.float64(77.789), 'Model': np.float64(3.069), 'City': np.float64(8.832), 'TestYear': np.float64(0.268)}
 
-== Algorithms ==
-        mean_rank  test_optimal  selected  last  median_skill_F0_%  median_skill_F1_%  median_skill_F2_%  beats_clim_raw
-Model                                                                                                                   
-CART         5.35           0.0       0.0  28.0              10.67              19.90              45.75              50
-GAM          3.47           6.0       4.0   0.0              13.56              24.17              49.22              55
-GBT          2.17          16.0       8.0   0.0              15.88              28.03              53.75              58
-Linear       5.02           1.0       2.0  28.0               9.53              23.93              41.30              51
-RF           1.60          30.0      24.0   0.0              15.88              29.02              53.91              58
-SVM          3.40           7.0      22.0   4.0              12.90              25.22              50.42              54
-Selected == test-optimal: 20 / 60; skill loss median 0.68 pp, max 8.10 pp
-Median Spearman (CV RMSE vs test RMSE across models): 0.80
-Median test/CV RMSE ratio: {'F0': 1.015, 'F1': 0.996, 'F2': 0.955}
-Median skill range among SVR/RF/GBT/GAM (pp): {'F0': 4.0, 'F1': 4.6, 'F2': 5.6}
+== Algorithms (Table V) ==
+        mean_rank  test_optimal  selected  last  medSS_F0  medSS_F1  medSS_F2  beats_clim_raw
+Model                                                                                        
+CART        5.350           0.0       0.0  28.0    10.671    19.896    45.747              50
+GAM         3.467           6.0       4.0   0.0    13.557    24.168    49.220              55
+GBT         2.167          16.0       8.0   0.0    15.875    28.030    53.753              58
+Linear      5.017           1.0       2.0  28.0     9.534    23.930    41.296              51
+RF          1.600          30.0      24.0   0.0    15.884    29.023    53.912              58
+SVM         3.400           7.0      22.0   4.0    12.896    25.218    50.416              54
 
 == Diebold-Mariano, selected model, Holm 5% ==
 Reference  FeatureSet
@@ -52,33 +71,75 @@ pers       F0            11
            F1            19
            F2            20
 
-== Bias and covariate shift (selected F1 model) ==
-Pearson r(MBE, d_RH2M) = -0.74
-Pearson r(MBE, d_DTR) = 0.72
-Pearson r(MBE, d_T2M) = 0.63
-Pearson r(MBE, d_ALLSKY_SFC_SW_DWN) = 0.09
-Pearson r(MBE, d_CLOUD_AMT) = -0.09
-Pearson r(MBE, d_PRECTOTCORR) = -0.49
-MBE > 0 in 18 of 20 site-years; climatology MBE range -0.14 to 0.45
-
 == Error structure of the selected F1 model ==
-Manaus          2024  SD ratio 0.60  mean error darkest decile +1.81
-Manaus          2025  SD ratio 0.64  mean error darkest decile +1.50
-Fortaleza       2024  SD ratio 0.72  mean error darkest decile +1.66
-Fortaleza       2025  SD ratio 0.70  mean error darkest decile +1.46
-Recife          2024  SD ratio 0.81  mean error darkest decile +1.03
-Recife          2025  SD ratio 0.82  mean error darkest decile +0.82
-Brasilia        2024  SD ratio 0.76  mean error darkest decile +1.59
-Brasilia        2025  SD ratio 0.83  mean error darkest decile +1.59
-Cuiaba          2024  SD ratio 0.66  mean error darkest decile +1.99
-Cuiaba          2025  SD ratio 0.69  mean error darkest decile +1.90
-Belo Horizonte  2024  SD ratio 0.70  mean error darkest decile +1.51
-Belo Horizonte  2025  SD ratio 0.81  mean error darkest decile +1.55
-Rio de Janeiro  2024  SD ratio 0.80  mean error darkest decile +1.38
-Rio de Janeiro  2025  SD ratio 0.82  mean error darkest decile +1.57
-Sao Paulo       2024  SD ratio 0.85  mean error darkest decile +1.12
-Sao Paulo       2025  SD ratio 0.81  mean error darkest decile +1.29
-Curitiba        2024  SD ratio 0.92  mean error darkest decile +0.87
-Curitiba        2025  SD ratio 0.91  mean error darkest decile +0.78
-Porto Alegre    2024  SD ratio 0.84  mean error darkest decile +0.63
-Porto Alegre    2025  SD ratio 0.87  mean error darkest decile +0.59
+              City  TestYear Model  sd_ratio  dark_err
+0           Manaus      2024    RF   59.6402    1.8129
+1           Manaus      2025    RF   64.3384    1.4977
+2        Fortaleza      2024    RF   71.9132    1.6560
+3        Fortaleza      2025    RF   69.6198    1.4576
+4           Recife      2024    RF   80.9258    1.0312
+5           Recife      2025    RF   81.6504    0.8181
+6         Brasilia      2024   SVM   76.3689    1.5914
+7         Brasilia      2025   SVM   83.0945    1.5878
+8           Cuiaba      2024   SVM   66.3935    1.9889
+9           Cuiaba      2025   SVM   68.6781    1.8982
+10  Belo Horizonte      2024   GAM   69.7385    1.5138
+11  Belo Horizonte      2025   GAM   81.3943    1.5451
+12  Rio de Janeiro      2024   GBT   79.5462    1.3759
+13  Rio de Janeiro      2025   GBT   81.9007    1.5740
+14       Sao Paulo      2024   SVM   84.9229    1.1160
+15       Sao Paulo      2025   SVM   81.1806    1.2863
+16        Curitiba      2024   SVM   92.1426    0.8671
+17        Curitiba      2025   SVM   91.3706    0.7829
+18    Porto Alegre      2024   SVM   83.8194    0.6297
+19    Porto Alegre      2025   SVM   86.7516    0.5919
+
+Squared bias share of MSE (%), F1:
+              City  TestYear  bshare
+0           Manaus      2024    3.98
+1           Manaus      2025    7.85
+2        Fortaleza      2024    0.57
+3        Fortaleza      2025    0.21
+4           Recife      2024    4.76
+5           Recife      2025    0.71
+6         Brasilia      2024   10.72
+7         Brasilia      2025   22.06
+8           Cuiaba      2024   21.93
+9           Cuiaba      2025   10.43
+10  Belo Horizonte      2024   24.82
+11  Belo Horizonte      2025   11.17
+12  Rio de Janeiro      2024   14.03
+13  Rio de Janeiro      2025    7.43
+14       Sao Paulo      2024   27.10
+15       Sao Paulo      2025   27.68
+16        Curitiba      2024   17.78
+17        Curitiba      2025   10.40
+18    Porto Alegre      2024    0.69
+19    Porto Alegre      2025    0.84
+
+== Grouped importance share, RF F1 (%) ==
+Group           Astronomical (TOA, DOY)  Diurnal temperature range  Precipitation  Relative humidity  Temperature (T2M)  Wind and pressure
+City                                                                                                                                      
+Manaus                            3.133                     16.360         68.996              1.265              3.522              6.723
+Fortaleza                        15.787                     11.779         57.472             11.529              1.322              2.111
+Recife                           38.134                      4.473         33.944             23.265              0.184              0.000
+Brasilia                         48.679                     23.771         21.312              1.831              2.498              1.908
+Cuiaba                           58.078                     21.447         16.012              0.000              3.746              0.716
+Belo Horizonte                   51.776                     14.882         22.742              3.987              3.625              2.989
+Rio de Janeiro                   45.347                     15.312         25.890              1.598              9.180              2.673
+Sao Paulo                        54.768                     13.014         18.276              6.126              7.619              0.198
+Curitiba                         52.293                      5.157          7.756             30.252              3.896              0.647
+Porto Alegre                     57.145                      9.717         14.967             16.498              0.887              0.786
+
+Bias as share of mean test-year H (F1, MBE >= 0.3):
+               City  TestYear    MBE     pct
+125        Brasilia      2025  0.406   7.203
+160          Cuiaba      2024  0.456   8.654
+161          Cuiaba      2025  0.312   5.956
+202  Belo Horizonte      2024  0.450   8.831
+203  Belo Horizonte      2025  0.315   6.111
+236  Rio de Janeiro      2024  0.356   7.697
+268       Sao Paulo      2024  0.511  11.276
+269       Sao Paulo      2025  0.564  12.138
+304        Curitiba      2024  0.429   9.977
+305        Curitiba      2025  0.308   6.922

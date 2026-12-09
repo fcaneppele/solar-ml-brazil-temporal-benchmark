@@ -1,8 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below (and the associated article once published)."
 title: "Predictor information content vs. algorithm choice in ML estimation of daily solar energy: code, data and results (10 Brazilian cities, NASA/POWER 2020-2025)"
-version: 1.0.0
-date-released: 2026-10-22
+abstract: >-
+  Code, input data and results accompanying the manuscript "Predictor Information Content Versus
+  Algorithm Choice in Machine Learning Estimation of Daily Solar Energy: A Temporally Validated
+  Benchmark for Ten Brazilian Cities" (submitted to IEEE Access). Funding: National Council for
+  Scientific and Technological Development (CNPq), Brazil, Grant 401718/2023-9 (CNPq/MCTI Call
+  No. 10/2023, Category A, Emerging Groups).
+type: software
+version: 1.1.0
+date-released: 2026-12-09
 license: MIT
 repository-code: "https://github.com/fcaneppele/solar-ml-brazil-temporal-benchmark"
 authors:
@@ -26,11 +33,11 @@ authors:
   - family-names: "Frigo"
     given-names: "Murilo Miceno"
     orcid: "https://orcid.org/0000-0002-2499-7592"
-    affiliation: "Federal Institute of Mato Grosso do Sul (IFMS)"
+    affiliation: "Federal Institute of Education, Science and Technology of Mato Grosso do Sul (IFMS)"
   - family-names: "Calça"
     given-names: "Marcus Vinícius Contes"
     orcid: "https://orcid.org/0000-0002-5685-3980"
-    affiliation: "SENAI-SP"
+    affiliation: "SENAI São Paulo University Center"
   - family-names: "Malagueta"
     given-names: "Diego Cunha"
     orcid: "https://orcid.org/0000-0001-8352-7462"
@@ -47,4 +54,5 @@ keywords:
   - photovoltaic systems
   - distributed generation
   - Diebold-Mariano test
+  - temporal validation
   - Brazil

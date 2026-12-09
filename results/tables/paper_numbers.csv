@@ -1,0 +1,899 @@
+key,value,description,source
+data.ndays.Manaus,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Manaus,0.0,missing values,data/raw
+data.ndays.Fortaleza,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Fortaleza,0.0,missing values,data/raw
+data.ndays.Recife,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Recife,0.0,missing values,data/raw
+data.ndays.Brasilia,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Brasilia,0.0,missing values,data/raw
+data.ndays.Cuiaba,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Cuiaba,0.0,missing values,data/raw
+data.ndays.Belo Horizonte,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Belo Horizonte,0.0,missing values,data/raw
+data.ndays.Rio de Janeiro,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Rio de Janeiro,0.0,missing values,data/raw
+data.ndays.Sao Paulo,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Sao Paulo,0.0,missing values,data/raw
+data.ndays.Curitiba,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Curitiba,0.0,missing values,data/raw
+data.ndays.Porto Alegre,2192.0,days in raw series 2020-01-01..2025-12-31,data/raw
+data.nmissing.Porto Alegre,0.0,missing values,data/raw
+sites.lat_min_S,3.119,northernmost latitude (deg S),01_run_pipeline.CITIES
+sites.lat_max_S,30.035,southernmost latitude (deg S),01_run_pipeline.CITIES
+sites.lat_span,26.916,latitudinal span (deg),01_run_pipeline.CITIES
+t1.lat.Manaus,-3.119,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Manaus,-60.022,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Manaus,4.65933627652293,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Manaus,1.1945448705820128,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Manaus,4.2417,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Manaus,5.395733333333334,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Manaus,0.46977729056462,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Manaus,74.94588637919233,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Manaus,1.1540333333333344,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Manaus,1.1413474657534246,Table I / II-A dd,data/raw (2020-2023)
+t1.lat.Fortaleza,-3.732,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Fortaleza,-38.527,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Fortaleza,5.746728952772075,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Fortaleza,1.191105938080092,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Fortaleza,4.943614999999999,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Fortaleza,6.763212903225807,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Fortaleza,0.5777453956752385,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Fortaleza,57.604825462012315,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Fortaleza,1.8195979032258078,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Fortaleza,0.7787319863013699,Table I / II-A dd,data/raw (2020-2023)
+t1.lat.Recife,-8.054,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Recife,-34.881,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Recife,6.0000445585215605,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Recife,1.142170728382343,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Recife,4.586483333333334,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Recife,6.880050833333333,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Recife,0.6054440638665795,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Recife,44.07794661190965,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Recife,2.293567499999999,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Recife,0.6876347945205479,Table I / II-A dd,data/raw (2020-2023)
+t1.lat.Brasilia,-15.794,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Brasilia,-47.882,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Brasilia,5.604252566735113,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Brasilia,1.1878567748124023,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Brasilia,4.941934166666667,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Brasilia,6.256342500000001,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Brasilia,0.5912470458337256,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Brasilia,52.73380561259411,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Brasilia,1.3144083333333336,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Brasilia,0.7129809589041095,Table I / II-A dd,data/raw (2020-2023)
+t1.lat.Cuiaba,-15.601,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Cuiaba,-56.097,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Cuiaba,5.422392470910336,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Cuiaba,1.2439929621318944,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Cuiaba,4.43387,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Cuiaba,6.153664166666667,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Cuiaba,0.5697649255070525,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Cuiaba,56.8709582477755,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Cuiaba,1.7197941666666674,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Cuiaba,0.8583699315068494,Table I / II-A dd,data/raw (2020-2023)
+t1.lat.Belo Horizonte,-19.917,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Belo Horizonte,-43.935,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Belo Horizonte,5.08795749486653,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Belo Horizonte,1.3755117945173934,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Belo Horizonte,4.148855,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Belo Horizonte,5.821296666666667,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Belo Horizonte,0.5470183089288574,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Belo Horizonte,55.39625598904859,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Belo Horizonte,1.6724416666666668,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Belo Horizonte,0.8341561643835618,Table I / II-A dd,data/raw (2020-2023)
+t1.lat.Rio de Janeiro,-22.907,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Rio de Janeiro,-43.173,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Rio de Janeiro,4.626949691991786,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Rio de Janeiro,1.6364495088981055,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Rio de Janeiro,3.4010625,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Rio de Janeiro,5.734104032258065,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Rio de Janeiro,0.5064327819904377,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Rio de Janeiro,62.146125941136205,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Rio de Janeiro,2.333041532258065,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Rio de Janeiro,1.0217678082191781,Table I / II-A dd,data/raw (2020-2023)
+t1.lat.Sao Paulo,-23.55,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Sao Paulo,-46.633,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Sao Paulo,4.6122285420944555,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Sao Paulo,1.5849262552309515,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Sao Paulo,3.24539,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Sao Paulo,5.821216666666667,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Sao Paulo,0.5083770440070827,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Sao Paulo,61.51097193702943,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Sao Paulo,2.5758266666666674,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Sao Paulo,0.9906806849315067,Table I / II-A dd,data/raw (2020-2023)
+t1.lat.Curitiba,-25.428,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Curitiba,-49.273,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Curitiba,4.402043121149897,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Curitiba,1.8406467386219352,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Curitiba,2.7772116666666666,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Curitiba,5.910482258064516,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Curitiba,0.48847581495671083,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Curitiba,66.32440793976728,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Curitiba,3.13327059139785,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Curitiba,1.1168613698630137,Table I / II-A dd,data/raw (2020-2023)
+t1.lat.Porto Alegre,-30.035,Table I / II-A lat,data/raw (2020-2023)
+t1.lon.Porto Alegre,-51.218,Table I / II-A lon,data/raw (2020-2023)
+t1.H.Porto Alegre,4.623614579055441,Table I / II-A H,data/raw (2020-2023)
+t1.SD.Porto Alegre,2.2046095985301206,Table I / II-A SD,data/raw (2020-2023)
+t1.mlo.Porto Alegre,2.3417983333333336,Table I / II-A mlo,data/raw (2020-2023)
+t1.mhi.Porto Alegre,6.784823387096774,Table I / II-A mhi,data/raw (2020-2023)
+t1.KT.Porto Alegre,0.5229630689964395,Table I / II-A KT,data/raw (2020-2023)
+t1.cloud.Porto Alegre,55.84939767282683,Table I / II-A cloud,data/raw (2020-2023)
+t1.mrange.Porto Alegre,4.44302505376344,Table I / II-A mrange,data/raw (2020-2023)
+t1.dd.Porto Alegre,1.2879984246575342,Table I / II-A dd,data/raw (2020-2023)
+data.ntrain,1461.0,training days,data/raw
+data.ntest.2024,366.0,test days 2024,data/raw
+data.ntest.2025,365.0,test days 2025,data/raw
+sp.T2M.Manaus,0.46032611377912647,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Manaus,0.5233453687943043,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Manaus,-0.4479500048690896,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Manaus,0.32707969842213463,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Manaus,-0.12660833223010132,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Manaus,-0.6003489374408383,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Manaus,-0.039055735129130485,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Manaus,-0.7797949602035537,"Spearman rho, training period",data/raw (2020-2023)
+sp.T2M.Fortaleza,0.3777345832176633,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Fortaleza,0.6523227372647199,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Fortaleza,-0.7052513265049486,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Fortaleza,0.5789309807830928,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Fortaleza,-0.006636198555629802,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Fortaleza,-0.6718763016794947,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Fortaleza,0.2485283077386098,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Fortaleza,-0.7587215588320015,"Spearman rho, training period",data/raw (2020-2023)
+sp.T2M.Recife,0.5254703083626038,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Recife,0.7681097143944211,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Recife,-0.8018686723502232,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Recife,0.01024076206604107,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Recife,-0.37843403671308895,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Recife,-0.7229269302843688,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Recife,0.6914183450665059,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Recife,-0.5379322467039068,"Spearman rho, training period",data/raw (2020-2023)
+sp.T2M.Brasilia,0.4232956462427007,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Brasilia,0.36674058561621903,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Brasilia,-0.3425881238335653,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Brasilia,0.06312006320115102,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Brasilia,-0.06018308100692943,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Brasilia,-0.3080932456010513,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Brasilia,0.2028636522778078,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Brasilia,-0.4764510610786273,"Spearman rho, training period",data/raw (2020-2023)
+sp.T2M.Cuiaba,0.37321193875923947,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Cuiaba,0.19398932824997905,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Cuiaba,-0.16334717122452605,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Cuiaba,-0.04102582568698281,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Cuiaba,-0.2828496017728216,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Cuiaba,-0.11512533138804498,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Cuiaba,0.33673169209331244,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Cuiaba,-0.36525255967158593,"Spearman rho, training period",data/raw (2020-2023)
+sp.T2M.Belo Horizonte,0.5050881744515379,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Belo Horizonte,0.24244894804640654,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Belo Horizonte,-0.2087245900048411,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Belo Horizonte,-0.1710347047057749,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Belo Horizonte,-0.24190859806131534,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Belo Horizonte,-0.17282667316120848,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Belo Horizonte,0.3806414283070345,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Belo Horizonte,-0.42166875055186565,"Spearman rho, training period",data/raw (2020-2023)
+sp.T2M.Rio de Janeiro,0.5472223202690454,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Rio de Janeiro,0.49946984807417266,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Rio de Janeiro,-0.17228849116158657,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Rio de Janeiro,-0.3519252997474013,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Rio de Janeiro,-0.386077895881412,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Rio de Janeiro,-0.3012425854629072,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Rio de Janeiro,0.38899337631021086,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Rio de Janeiro,-0.5537103169398403,"Spearman rho, training period",data/raw (2020-2023)
+sp.T2M.Sao Paulo,0.5118122573806678,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Sao Paulo,0.45294471864076785,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Sao Paulo,-0.45722026097480545,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Sao Paulo,-0.15428766756358303,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Sao Paulo,-0.29017365423982056,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Sao Paulo,-0.3048159678781448,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Sao Paulo,0.4398730622111609,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Sao Paulo,-0.5419974734889995,"Spearman rho, training period",data/raw (2020-2023)
+sp.T2M.Curitiba,0.514299695240069,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Curitiba,0.5754780108442957,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Curitiba,-0.6785999006883309,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Curitiba,-0.09884701429489352,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Curitiba,-0.2730150269451665,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Curitiba,-0.34702931477505167,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Curitiba,0.5017793407625085,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Curitiba,-0.6029138535554871,"Spearman rho, training period",data/raw (2020-2023)
+sp.T2M.Porto Alegre,0.4762078013324657,"Spearman rho, training period",data/raw (2020-2023)
+sp.DTR.Porto Alegre,0.5059786564262045,"Spearman rho, training period",data/raw (2020-2023)
+sp.RH2M.Porto Alegre,-0.6610778278700095,"Spearman rho, training period",data/raw (2020-2023)
+sp.WS2M.Porto Alegre,0.09479753711588314,"Spearman rho, training period",data/raw (2020-2023)
+sp.PS.Porto Alegre,-0.1377634151024176,"Spearman rho, training period",data/raw (2020-2023)
+sp.PRECTOTCORR.Porto Alegre,-0.47916390615968485,"Spearman rho, training period",data/raw (2020-2023)
+sp.TOA_SW_DWN.Porto Alegre,0.6926941636216795,"Spearman rho, training period",data/raw (2020-2023)
+sp.CLOUD_AMT.Porto Alegre,-0.6755234379643291,"Spearman rho, training period",data/raw (2020-2023)
+sp.cloud_all_negative,1.0,cloud rho < 0 at every site (1 = true),data/raw
+sp.inland_max_abs,0.5118122573806678,"max |rho| near-surface vars, inland CW/SE sites",data/raw
+design.nconfig.Linear,1.0,grid configurations,01_run_pipeline.make_models
+design.nconfig.CART,12.0,grid configurations,01_run_pipeline.make_models
+design.nconfig.SVM,12.0,grid configurations,01_run_pipeline.make_models
+design.nconfig.RF,8.0,grid configurations,01_run_pipeline.make_models
+design.nconfig.GBT,8.0,grid configurations,01_run_pipeline.make_models
+design.nconfig.GAM,3.0,grid configurations,01_run_pipeline.make_models
+design.rf_trees,400.0,RF trees,01_run_pipeline.make_models
+design.gam_knots,8.0,GAM knots,01_run_pipeline.make_models
+design.gam_degree,3.0,GAM spline degree,01_run_pipeline.make_models
+design.seed,42.0,random seed,01_run_pipeline.SEED
+design.cv_folds,4.0,TimeSeriesSplit(n_splits=4),01_run_pipeline.main
+design.cv_block,292.0,validation block (days),TimeSeriesSplit: n // (k+1)
+design.clim_window,15.0,climatology moving window (days),01_run_pipeline.climatology_ref
+design.perm_repeats,20.0,permutation repeats,01_run_pipeline.grouped_perm_importance
+design.nw_lag_unique,1.0,NW lag = 5 in all tests,diebold_mariano.csv
+design.holm_family,60.0,tests per reference,diebold_mariano.csv
+design.nruns,360.0,model runs,results_all.csv
+design.ncomb_2024,180.0,runs in 2024,results_all.csv
+mean.R2.F0.2024,0.38620099999999996,"mean R2, selected",results_all.csv[is_selected]
+mean.SS.F0.2024,13.991999999999999,mean skill vs clim (%),results_all.csv[is_selected]
+mean.nRMSE.F0.2024,22.526676,mean nRMSE (%),results_all.csv[is_selected]
+mean.MBE.F0.2024,0.35337300000000005,mean MBE,results_all.csv[is_selected]
+mean.R2.F0.2025,0.46265,"mean R2, selected",results_all.csv[is_selected]
+mean.SS.F0.2025,15.652199999999999,mean skill vs clim (%),results_all.csv[is_selected]
+mean.nRMSE.F0.2025,21.371245,mean nRMSE (%),results_all.csv[is_selected]
+mean.MBE.F0.2025,0.175097,mean MBE,results_all.csv[is_selected]
+mean.R2.F1.2024,0.558638,"mean R2, selected",results_all.csv[is_selected]
+mean.SS.F1.2024,27.2023,mean skill vs clim (%),results_all.csv[is_selected]
+mean.nRMSE.F1.2024,18.598113,mean nRMSE (%),results_all.csv[is_selected]
+mean.MBE.F1.2024,0.276464,mean MBE,results_all.csv[is_selected]
+mean.R2.F1.2025,0.590963,"mean R2, selected",results_all.csv[is_selected]
+mean.SS.F1.2025,27.4775,mean skill vs clim (%),results_all.csv[is_selected]
+mean.nRMSE.F1.2025,18.027442999999998,mean nRMSE (%),results_all.csv[is_selected]
+mean.MBE.F1.2025,0.245187,mean MBE,results_all.csv[is_selected]
+mean.R2.F2.2024,0.788387,"mean R2, selected",results_all.csv[is_selected]
+mean.SS.F2.2024,49.6554,mean skill vs clim (%),results_all.csv[is_selected]
+mean.nRMSE.F2.2024,12.880306999999998,mean nRMSE (%),results_all.csv[is_selected]
+mean.MBE.F2.2024,0.179576,mean MBE,results_all.csv[is_selected]
+mean.R2.F2.2025,0.824662,"mean R2, selected",results_all.csv[is_selected]
+mean.SS.F2.2025,52.5463,mean skill vs clim (%),results_all.csv[is_selected]
+mean.nRMSE.F2.2025,11.736228,mean nRMSE (%),results_all.csv[is_selected]
+mean.MBE.F2.2025,0.11129499999999999,mean MBE,results_all.csv[is_selected]
+gain.median.F0F1,13.4455,median skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.median.F1F2,23.912499999999998,median skill gain F1->F2 (pp),results_all.csv[is_selected]
+gain.max.F0F1,31.387999999999998,max skill gain F0->F1 (pp),results_all.csv[is_selected]
+order.all,1.0,F0<F1<F2 for R2 and skill everywhere (1 = true),results_all.csv[is_selected]
+gain.F0F1.Belo Horizonte.2024,16.910999999999998,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Belo Horizonte.2025,10.147,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Brasilia.2024,16.362,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Brasilia.2025,13.300999999999998,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Cuiaba.2024,14.640999999999998,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Cuiaba.2025,8.983999999999998,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Curitiba.2024,19.234,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Curitiba.2025,14.721999999999996,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Fortaleza.2024,1.9809999999999994,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Fortaleza.2025,3.6809999999999983,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Manaus.2024,0.09699999999999986,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Manaus.2025,3.067,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Porto Alegre.2024,24.287,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Porto Alegre.2025,31.387999999999998,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Recife.2024,8.106,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Recife.2025,6.647,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Rio de Janeiro.2024,16.894000000000002,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Rio de Janeiro.2025,16.078999999999997,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Sao Paulo.2024,13.59,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.F0F1.Sao Paulo.2025,10.237000000000002,skill gain F0->F1 (pp),results_all.csv[is_selected]
+gain.CWSES.min.2024,13.59,min gain CW/SE/S (pp),results_all.csv[is_selected]
+gain.CWSES.max.2024,24.287,max gain CW/SE/S (pp),results_all.csv[is_selected]
+gain.CWSES.min.2025,8.983999999999998,min gain CW/SE/S (pp),results_all.csv[is_selected]
+gain.CWSES.max.2025,31.387999999999998,max gain CW/SE/S (pp),results_all.csv[is_selected]
+eta2.FeatureSet,77.78930802285949,eta2 (%),results_all.csv (360 runs)
+eta2.Model,3.069326807651763,eta2 (%),results_all.csv (360 runs)
+eta2.City,8.831782295636922,eta2 (%),results_all.csv (360 runs)
+eta2.TestYear,0.26777469681452776,eta2 (%),results_all.csv (360 runs)
+eta2.residual,10.041808177037304,interactions (%),results_all.csv (360 runs)
+sel.SS.Manaus.F0.2024,20.362,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Manaus.F0.2024,0.41836,R2,results_all.csv[is_selected]
+sel.nRMSE.Manaus.F0.2024,19.56859,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Manaus.F0.2024,0.20064,MBE,results_all.csv[is_selected]
+sel.SSp.Manaus.F0.2024,34.183,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Manaus.F0.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Manaus.F0.2025,13.644,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Manaus.F0.2025,0.30338,R2,results_all.csv[is_selected]
+sel.nRMSE.Manaus.F0.2025,20.81603,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Manaus.F0.2025,0.2642,MBE,results_all.csv[is_selected]
+sel.SSp.Manaus.F0.2025,28.316000000000003,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Manaus.F0.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Manaus.F1.2024,20.459,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Manaus.F1.2024,0.41979,R2,results_all.csv[is_selected]
+sel.nRMSE.Manaus.F1.2024,19.54454,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Manaus.F1.2024,0.1854,MBE,results_all.csv[is_selected]
+sel.SSp.Manaus.F1.2024,34.264,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Manaus.F1.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Manaus.F1.2025,16.711000000000002,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Manaus.F1.2025,0.35198,R2,results_all.csv[is_selected]
+sel.nRMSE.Manaus.F1.2025,20.07675,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Manaus.F1.2025,0.2615,MBE,results_all.csv[is_selected]
+sel.SSp.Manaus.F1.2025,30.861,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Manaus.F1.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Manaus.F2.2024,37.861,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Manaus.F2.2024,0.64589,R2,results_all.csv[is_selected]
+sel.nRMSE.Manaus.F2.2024,15.26875,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Manaus.F2.2024,0.1569,MBE,results_all.csv[is_selected]
+sel.SSp.Manaus.F2.2024,48.644999999999996,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Manaus.F2.2024,GBT,selected model,results_all.csv[is_selected]
+sel.SS.Manaus.F2.2025,41.382999999999996,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Manaus.F2.2025,0.67904,R2,results_all.csv[is_selected]
+sel.nRMSE.Manaus.F2.2025,14.12958,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Manaus.F2.2025,0.12843,MBE,results_all.csv[is_selected]
+sel.SSp.Manaus.F2.2025,51.342,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Manaus.F2.2025,GBT,selected model,results_all.csv[is_selected]
+sel.SS.Fortaleza.F0.2024,20.394000000000002,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Fortaleza.F0.2024,0.57334,R2,results_all.csv[is_selected]
+sel.nRMSE.Fortaleza.F0.2024,15.01374,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Fortaleza.F0.2024,0.08501,MBE,results_all.csv[is_selected]
+sel.SSp.Fortaleza.F0.2024,34.776,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Fortaleza.F0.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Fortaleza.F0.2025,21.55,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Fortaleza.F0.2025,0.58854,R2,results_all.csv[is_selected]
+sel.nRMSE.Fortaleza.F0.2025,13.83715,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Fortaleza.F0.2025,0.03081,MBE,results_all.csv[is_selected]
+sel.SSp.Fortaleza.F0.2025,31.645,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Fortaleza.F0.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Fortaleza.F1.2024,22.375,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Fortaleza.F1.2024,0.59431,R2,results_all.csv[is_selected]
+sel.nRMSE.Fortaleza.F1.2024,14.64009,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Fortaleza.F1.2024,0.06318,MBE,results_all.csv[is_selected]
+sel.SSp.Fortaleza.F1.2024,36.399,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Fortaleza.F1.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Fortaleza.F1.2025,25.230999999999998,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Fortaleza.F1.2025,0.62625,R2,results_all.csv[is_selected]
+sel.nRMSE.Fortaleza.F1.2025,13.18786,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Fortaleza.F1.2025,0.03481,MBE,results_all.csv[is_selected]
+sel.SSp.Fortaleza.F1.2025,34.853,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Fortaleza.F1.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Fortaleza.F2.2024,47.028999999999996,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Fortaleza.F2.2024,0.81108,R2,results_all.csv[is_selected]
+sel.nRMSE.Fortaleza.F2.2024,9.99037,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Fortaleza.F2.2024,0.06617,MBE,results_all.csv[is_selected]
+sel.SSp.Fortaleza.F2.2024,56.599,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Fortaleza.F2.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Fortaleza.F2.2025,47.636,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Fortaleza.F2.2025,0.81668,R2,results_all.csv[is_selected]
+sel.nRMSE.Fortaleza.F2.2025,9.23607,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Fortaleza.F2.2025,0.04267,MBE,results_all.csv[is_selected]
+sel.SSp.Fortaleza.F2.2025,54.374,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Fortaleza.F2.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Recife.F0.2024,7.452,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Recife.F0.2024,0.60852,R2,results_all.csv[is_selected]
+sel.nRMSE.Recife.F0.2024,11.30046,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Recife.F0.2024,0.21392,MBE,results_all.csv[is_selected]
+sel.SSp.Recife.F0.2024,26.827,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Recife.F0.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Recife.F0.2025,21.427,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Recife.F0.2025,0.67274,R2,results_all.csv[is_selected]
+sel.nRMSE.Recife.F0.2025,10.28896,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Recife.F0.2025,0.08043,MBE,results_all.csv[is_selected]
+sel.SSp.Recife.F0.2025,22.96,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Recife.F0.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Recife.F1.2024,15.558,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Recife.F1.2024,0.67409,R2,results_all.csv[is_selected]
+sel.nRMSE.Recife.F1.2024,10.3107,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Recife.F1.2024,0.13569,MBE,results_all.csv[is_selected]
+sel.SSp.Recife.F1.2024,33.236,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Recife.F1.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Recife.F1.2025,28.073999999999998,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Recife.F1.2025,0.72577,R2,results_all.csv[is_selected]
+sel.nRMSE.Recife.F1.2025,9.4186,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Recife.F1.2025,0.04806,MBE,results_all.csv[is_selected]
+sel.SSp.Recife.F1.2025,29.476999999999997,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Recife.F1.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Recife.F2.2024,38.605000000000004,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Recife.F2.2024,0.82772,R2,results_all.csv[is_selected]
+sel.nRMSE.Recife.F2.2024,7.49657,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Recife.F2.2024,0.09275,MBE,results_all.csv[is_selected]
+sel.SSp.Recife.F2.2024,51.458000000000006,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Recife.F2.2024,Linear,selected model,results_all.csv[is_selected]
+sel.SS.Recife.F2.2025,51.245,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Recife.F2.2025,0.87399,R2,results_all.csv[is_selected]
+sel.nRMSE.Recife.F2.2025,6.3844,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Recife.F2.2025,0.10482,MBE,results_all.csv[is_selected]
+sel.SSp.Recife.F2.2025,52.196,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Recife.F2.2025,Linear,selected model,results_all.csv[is_selected]
+sel.SS.Brasilia.F0.2024,9.826,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Brasilia.F0.2024,0.23499,R2,results_all.csv[is_selected]
+sel.nRMSE.Brasilia.F0.2024,17.93397,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Brasilia.F0.2024,0.37633,MBE,results_all.csv[is_selected]
+sel.SSp.Brasilia.F0.2024,3.016,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Brasilia.F0.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Brasilia.F0.2025,11.100999999999999,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Brasilia.F0.2025,0.28997,R2,results_all.csv[is_selected]
+sel.nRMSE.Brasilia.F0.2025,18.03695,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Brasilia.F0.2025,0.32858,MBE,results_all.csv[is_selected]
+sel.SSp.Brasilia.F0.2025,6.808,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Brasilia.F0.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Brasilia.F1.2024,26.188,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Brasilia.F1.2024,0.48742,R2,results_all.csv[is_selected]
+sel.nRMSE.Brasilia.F1.2024,14.67988,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Brasilia.F1.2024,0.26358,MBE,results_all.csv[is_selected]
+sel.SSp.Brasilia.F1.2024,20.613999999999997,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Brasilia.F1.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Brasilia.F1.2025,24.401999999999997,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Brasilia.F1.2025,0.48654,R2,results_all.csv[is_selected]
+sel.nRMSE.Brasilia.F1.2025,15.33825,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Brasilia.F1.2025,0.40621,MBE,results_all.csv[is_selected]
+sel.SSp.Brasilia.F1.2025,20.752000000000002,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Brasilia.F1.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Brasilia.F2.2024,56.015,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Brasilia.F2.2024,0.81798,R2,results_all.csv[is_selected]
+sel.nRMSE.Brasilia.F2.2024,8.74775,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Brasilia.F2.2024,0.09389,MBE,results_all.csv[is_selected]
+sel.SSp.Brasilia.F2.2024,52.693999999999996,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Brasilia.F2.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Brasilia.F2.2025,54.092,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Brasilia.F2.2025,0.81065,R2,results_all.csv[is_selected]
+sel.nRMSE.Brasilia.F2.2025,9.31443,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Brasilia.F2.2025,0.13202,MBE,results_all.csv[is_selected]
+sel.SSp.Brasilia.F2.2025,51.87500000000001,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Brasilia.F2.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Cuiaba.F0.2024,-2.34,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Cuiaba.F0.2024,-0.00675,R2,results_all.csv[is_selected]
+sel.nRMSE.Cuiaba.F0.2024,21.56541,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Cuiaba.F0.2024,0.58092,MBE,results_all.csv[is_selected]
+sel.SSp.Cuiaba.F0.2024,-4.074,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Cuiaba.F0.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Cuiaba.F0.2025,8.977,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Cuiaba.F0.2025,0.2,R2,results_all.csv[is_selected]
+sel.nRMSE.Cuiaba.F0.2025,20.46543,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Cuiaba.F0.2025,0.24932,MBE,results_all.csv[is_selected]
+sel.SSp.Cuiaba.F0.2025,16.363,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Cuiaba.F0.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Cuiaba.F1.2024,12.301,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Cuiaba.F1.2024,0.26071,R2,results_all.csv[is_selected]
+sel.nRMSE.Cuiaba.F1.2024,18.48006,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Cuiaba.F1.2024,0.45625,MBE,results_all.csv[is_selected]
+sel.SSp.Cuiaba.F1.2024,10.816,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Cuiaba.F1.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Cuiaba.F1.2025,17.961,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Cuiaba.F1.2025,0.35012,R2,results_all.csv[is_selected]
+sel.nRMSE.Cuiaba.F1.2025,18.44558,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Cuiaba.F1.2025,0.31243,MBE,results_all.csv[is_selected]
+sel.SSp.Cuiaba.F1.2025,24.618000000000002,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Cuiaba.F1.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Cuiaba.F2.2024,40.19,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Cuiaba.F2.2024,0.65614,R2,results_all.csv[is_selected]
+sel.nRMSE.Cuiaba.F2.2024,12.60341,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Cuiaba.F2.2024,0.27708,MBE,results_all.csv[is_selected]
+sel.SSp.Cuiaba.F2.2024,39.176,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Cuiaba.F2.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Cuiaba.F2.2025,46.073,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Cuiaba.F2.2025,0.71919,R2,results_all.csv[is_selected]
+sel.nRMSE.Cuiaba.F2.2025,12.12497,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Cuiaba.F2.2025,0.10436,MBE,results_all.csv[is_selected]
+sel.SSp.Cuiaba.F2.2025,50.44800000000001,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Cuiaba.F2.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Belo Horizonte.F0.2024,7.371999999999999,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Belo Horizonte.F0.2024,0.21355,R2,results_all.csv[is_selected]
+sel.nRMSE.Belo Horizonte.F0.2024,21.68322,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Belo Horizonte.F0.2024,0.45692,MBE,results_all.csv[is_selected]
+sel.SSp.Belo Horizonte.F0.2024,-2.368,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Belo Horizonte.F0.2024,GAM,selected model,results_all.csv[is_selected]
+sel.SS.Belo Horizonte.F0.2025,14.127999999999998,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Belo Horizonte.F0.2025,0.44811,R2,results_all.csv[is_selected]
+sel.nRMSE.Belo Horizonte.F0.2025,20.73266,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Belo Horizonte.F0.2025,0.14866,MBE,results_all.csv[is_selected]
+sel.SSp.Belo Horizonte.F0.2025,2.281,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Belo Horizonte.F0.2025,GAM,selected model,results_all.csv[is_selected]
+sel.SS.Belo Horizonte.F1.2024,24.282999999999998,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Belo Horizonte.F1.2024,0.47449,R2,results_all.csv[is_selected]
+sel.nRMSE.Belo Horizonte.F1.2024,17.72472,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Belo Horizonte.F1.2024,0.45037,MBE,results_all.csv[is_selected]
+sel.SSp.Belo Horizonte.F1.2024,16.32,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Belo Horizonte.F1.2024,GAM,selected model,results_all.csv[is_selected]
+sel.SS.Belo Horizonte.F1.2025,24.275,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Belo Horizonte.F1.2025,0.57083,R2,results_all.csv[is_selected]
+sel.nRMSE.Belo Horizonte.F1.2025,18.2828,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Belo Horizonte.F1.2025,0.31486,MBE,results_all.csv[is_selected]
+sel.SSp.Belo Horizonte.F1.2025,13.828,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Belo Horizonte.F1.2025,GAM,selected model,results_all.csv[is_selected]
+sel.SS.Belo Horizonte.F2.2024,50.908,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Belo Horizonte.F2.2024,0.77909,R2,results_all.csv[is_selected]
+sel.nRMSE.Belo Horizonte.F2.2024,11.49188,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Belo Horizonte.F2.2024,0.19983,MBE,results_all.csv[is_selected]
+sel.SSp.Belo Horizonte.F2.2024,45.745999999999995,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Belo Horizonte.F2.2024,GBT,selected model,results_all.csv[is_selected]
+sel.SS.Belo Horizonte.F2.2025,51.74999999999999,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Belo Horizonte.F2.2025,0.82576,R2,results_all.csv[is_selected]
+sel.nRMSE.Belo Horizonte.F2.2025,11.64935,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Belo Horizonte.F2.2025,0.07844,MBE,results_all.csv[is_selected]
+sel.SSp.Belo Horizonte.F2.2025,45.092999999999996,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Belo Horizonte.F2.2025,GBT,selected model,results_all.csv[is_selected]
+sel.SS.Rio de Janeiro.F0.2024,20.392,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Rio de Janeiro.F0.2024,0.38222,R2,results_all.csv[is_selected]
+sel.nRMSE.Rio de Janeiro.F0.2024,26.08683,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Rio de Janeiro.F0.2024,0.44766,MBE,results_all.csv[is_selected]
+sel.SSp.Rio de Janeiro.F0.2024,18.373,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Rio de Janeiro.F0.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Rio de Janeiro.F0.2025,16.051000000000002,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Rio de Janeiro.F0.2025,0.44559,R2,results_all.csv[is_selected]
+sel.nRMSE.Rio de Janeiro.F0.2025,27.08027,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Rio de Janeiro.F0.2025,0.11275,MBE,results_all.csv[is_selected]
+sel.SSp.Rio de Janeiro.F0.2025,5.406,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Rio de Janeiro.F0.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Rio de Janeiro.F1.2024,37.286,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Rio de Janeiro.F1.2024,0.6166,R2,results_all.csv[is_selected]
+sel.nRMSE.Rio de Janeiro.F1.2024,20.55097,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Rio de Janeiro.F1.2024,0.35575,MBE,results_all.csv[is_selected]
+sel.SSp.Rio de Janeiro.F1.2024,35.695,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Rio de Janeiro.F1.2024,GBT,selected model,results_all.csv[is_selected]
+sel.SS.Rio de Janeiro.F1.2025,32.129999999999995,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Rio de Janeiro.F1.2025,0.63762,R2,results_all.csv[is_selected]
+sel.nRMSE.Rio de Janeiro.F1.2025,21.89364,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Rio de Janeiro.F1.2025,0.28461,MBE,results_all.csv[is_selected]
+sel.SSp.Rio de Janeiro.F1.2025,23.523,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Rio de Janeiro.F1.2025,GBT,selected model,results_all.csv[is_selected]
+sel.SS.Rio de Janeiro.F2.2024,56.247,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Rio de Janeiro.F2.2024,0.81338,R2,results_all.csv[is_selected]
+sel.nRMSE.Rio de Janeiro.F2.2024,14.33769,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Rio de Janeiro.F2.2024,0.21953,MBE,results_all.csv[is_selected]
+sel.SSp.Rio de Janeiro.F2.2024,55.137,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Rio de Janeiro.F2.2024,GBT,selected model,results_all.csv[is_selected]
+sel.SS.Rio de Janeiro.F2.2025,61.79599999999999,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Rio de Janeiro.F2.2025,0.88518,R2,results_all.csv[is_selected]
+sel.nRMSE.Rio de Janeiro.F2.2025,12.32391,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Rio de Janeiro.F2.2025,0.12941,MBE,results_all.csv[is_selected]
+sel.SSp.Rio de Janeiro.F2.2025,56.95099999999999,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Rio de Janeiro.F2.2025,GBT,selected model,results_all.csv[is_selected]
+sel.SS.Sao Paulo.F0.2024,20.546,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Sao Paulo.F0.2024,0.39316,R2,results_all.csv[is_selected]
+sel.nRMSE.Sao Paulo.F0.2024,26.13217,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Sao Paulo.F0.2024,0.61977,MBE,results_all.csv[is_selected]
+sel.SSp.Sao Paulo.F0.2024,16.983,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Sao Paulo.F0.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Sao Paulo.F0.2025,15.308,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Sao Paulo.F0.2025,0.45555,R2,results_all.csv[is_selected]
+sel.nRMSE.Sao Paulo.F0.2025,26.24483,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Sao Paulo.F0.2025,0.41215,MBE,results_all.csv[is_selected]
+sel.SSp.Sao Paulo.F0.2025,14.574000000000002,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Sao Paulo.F0.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Sao Paulo.F1.2024,34.136,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Sao Paulo.F1.2024,0.58301,R2,results_all.csv[is_selected]
+sel.nRMSE.Sao Paulo.F1.2024,21.66224,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Sao Paulo.F1.2024,0.51143,MBE,results_all.csv[is_selected]
+sel.SSp.Sao Paulo.F1.2024,31.183,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Sao Paulo.F1.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Sao Paulo.F1.2025,25.545,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Sao Paulo.F1.2025,0.57922,R2,results_all.csv[is_selected]
+sel.nRMSE.Sao Paulo.F1.2025,23.07251,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Sao Paulo.F1.2025,0.56357,MBE,results_all.csv[is_selected]
+sel.SSp.Sao Paulo.F1.2025,24.9,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Sao Paulo.F1.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Sao Paulo.F2.2024,54.139,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Sao Paulo.F2.2024,0.79783,R2,results_all.csv[is_selected]
+sel.nRMSE.Sao Paulo.F2.2024,15.08345,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Sao Paulo.F2.2024,0.34406,MBE,results_all.csv[is_selected]
+sel.SSp.Sao Paulo.F2.2024,52.083,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Sao Paulo.F2.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Sao Paulo.F2.2025,52.398,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Sao Paulo.F2.2025,0.828,R2,results_all.csv[is_selected]
+sel.nRMSE.Sao Paulo.F2.2025,14.75127,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Sao Paulo.F2.2025,0.27571,MBE,results_all.csv[is_selected]
+sel.SSp.Sao Paulo.F2.2025,51.98500000000001,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Sao Paulo.F2.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Curitiba.F0.2024,18.778,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Curitiba.F0.2024,0.43648,R2,results_all.csv[is_selected]
+sel.nRMSE.Curitiba.F0.2024,30.99939,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Curitiba.F0.2024,0.55338,MBE,results_all.csv[is_selected]
+sel.SSp.Curitiba.F0.2024,12.27,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Curitiba.F0.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Curitiba.F0.2025,21.926000000000002,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Curitiba.F0.2025,0.6002,R2,results_all.csv[is_selected]
+sel.nRMSE.Curitiba.F0.2025,26.45059,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Curitiba.F0.2025,0.20308,MBE,results_all.csv[is_selected]
+sel.SSp.Curitiba.F0.2025,22.307,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Curitiba.F0.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Curitiba.F1.2024,38.012,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Curitiba.F1.2024,0.67177,R2,results_all.csv[is_selected]
+sel.nRMSE.Curitiba.F1.2024,23.65848,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Curitiba.F1.2024,0.42883,MBE,results_all.csv[is_selected]
+sel.SSp.Curitiba.F1.2024,33.045,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Curitiba.F1.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Curitiba.F1.2025,36.647999999999996,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Curitiba.F1.2025,0.73676,R2,results_all.csv[is_selected]
+sel.nRMSE.Curitiba.F1.2025,21.46306,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Curitiba.F1.2025,0.30813,MBE,results_all.csv[is_selected]
+sel.SSp.Curitiba.F1.2025,36.957,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Curitiba.F1.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Curitiba.F2.2024,53.952999999999996,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Curitiba.F2.2024,0.81888,R2,results_all.csv[is_selected]
+sel.nRMSE.Curitiba.F2.2024,17.57445,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Curitiba.F2.2024,0.29518,MBE,results_all.csv[is_selected]
+sel.SSp.Curitiba.F2.2024,50.263000000000005,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Curitiba.F2.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Curitiba.F2.2025,57.067,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Curitiba.F2.2025,0.87911,R2,results_all.csv[is_selected]
+sel.nRMSE.Curitiba.F2.2025,14.54509,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Curitiba.F2.2025,0.14412,MBE,results_all.csv[is_selected]
+sel.SSp.Curitiba.F2.2025,57.277,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Curitiba.F2.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Porto Alegre.F0.2024,17.138,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Porto Alegre.F0.2024,0.60814,R2,results_all.csv[is_selected]
+sel.nRMSE.Porto Alegre.F0.2024,34.98298,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Porto Alegre.F0.2024,-0.00082,MBE,results_all.csv[is_selected]
+sel.SSp.Porto Alegre.F0.2024,21.783,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Porto Alegre.F0.2024,RF,selected model,results_all.csv[is_selected]
+sel.SS.Porto Alegre.F0.2025,12.41,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Porto Alegre.F0.2025,0.62242,R2,results_all.csv[is_selected]
+sel.nRMSE.Porto Alegre.F0.2025,29.75958,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Porto Alegre.F0.2025,-0.07901,MBE,results_all.csv[is_selected]
+sel.SSp.Porto Alegre.F0.2025,20.649,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Porto Alegre.F0.2025,RF,selected model,results_all.csv[is_selected]
+sel.SS.Porto Alegre.F1.2024,41.425,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Porto Alegre.F1.2024,0.80419,R2,results_all.csv[is_selected]
+sel.nRMSE.Porto Alegre.F1.2024,24.72945,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Porto Alegre.F1.2024,-0.08584,MBE,results_all.csv[is_selected]
+sel.SSp.Porto Alegre.F1.2024,44.708999999999996,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Porto Alegre.F1.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Porto Alegre.F1.2025,43.797999999999995,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Porto Alegre.F1.2025,0.84454,R2,results_all.csv[is_selected]
+sel.nRMSE.Porto Alegre.F1.2025,19.09538,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Porto Alegre.F1.2025,-0.08231,MBE,results_all.csv[is_selected]
+sel.SSp.Porto Alegre.F1.2025,49.084,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Porto Alegre.F1.2025,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Porto Alegre.F2.2024,61.607,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Porto Alegre.F2.2024,0.91588,R2,results_all.csv[is_selected]
+sel.nRMSE.Porto Alegre.F2.2024,16.20875,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Porto Alegre.F2.2024,0.05037,MBE,results_all.csv[is_selected]
+sel.SSp.Porto Alegre.F2.2024,63.75999999999999,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Porto Alegre.F2.2024,SVM,selected model,results_all.csv[is_selected]
+sel.SS.Porto Alegre.F2.2025,62.022999999999996,skill vs clim (%),results_all.csv[is_selected]
+sel.R2.Porto Alegre.F2.2025,0.92902,R2,results_all.csv[is_selected]
+sel.nRMSE.Porto Alegre.F2.2025,12.90321,nRMSE (%),results_all.csv[is_selected]
+sel.MBE.Porto Alegre.F2.2025,-0.02703,MBE,results_all.csv[is_selected]
+sel.SSp.Porto Alegre.F2.2025,65.595,skill vs pers (%),results_all.csv[is_selected]
+sel.model.Porto Alegre.F2.2025,SVM,selected model,results_all.csv[is_selected]
+f0.interior.min,-2.34,"F0 skill min, Brasilia/Cuiaba/BH",results_all.csv[is_selected]
+f0.interior.max,14.127999999999998,"F0 skill max, Brasilia/Cuiaba/BH",results_all.csv[is_selected]
+t5.mean_rank.CART,5.35,Table V mean_rank,results_all.csv / diebold_mariano.csv
+t5.test_optimal.CART,0.0,Table V test_optimal,results_all.csv / diebold_mariano.csv
+t5.selected.CART,0.0,Table V selected,results_all.csv / diebold_mariano.csv
+t5.last.CART,28.0,Table V last,results_all.csv / diebold_mariano.csv
+t5.medSS_F0.CART,10.671,Table V medSS_F0,results_all.csv / diebold_mariano.csv
+t5.medSS_F1.CART,19.8955,Table V medSS_F1,results_all.csv / diebold_mariano.csv
+t5.medSS_F2.CART,45.74700000000001,Table V medSS_F2,results_all.csv / diebold_mariano.csv
+t5.beats_clim_raw.CART,50.0,Table V beats_clim_raw,results_all.csv / diebold_mariano.csv
+t5.mean_rank.GAM,3.466666666666667,Table V mean_rank,results_all.csv / diebold_mariano.csv
+t5.test_optimal.GAM,6.0,Table V test_optimal,results_all.csv / diebold_mariano.csv
+t5.selected.GAM,4.0,Table V selected,results_all.csv / diebold_mariano.csv
+t5.last.GAM,0.0,Table V last,results_all.csv / diebold_mariano.csv
+t5.medSS_F0.GAM,13.557,Table V medSS_F0,results_all.csv / diebold_mariano.csv
+t5.medSS_F1.GAM,24.168,Table V medSS_F1,results_all.csv / diebold_mariano.csv
+t5.medSS_F2.GAM,49.2205,Table V medSS_F2,results_all.csv / diebold_mariano.csv
+t5.beats_clim_raw.GAM,55.0,Table V beats_clim_raw,results_all.csv / diebold_mariano.csv
+t5.mean_rank.GBT,2.1666666666666665,Table V mean_rank,results_all.csv / diebold_mariano.csv
+t5.test_optimal.GBT,16.0,Table V test_optimal,results_all.csv / diebold_mariano.csv
+t5.selected.GBT,8.0,Table V selected,results_all.csv / diebold_mariano.csv
+t5.last.GBT,0.0,Table V last,results_all.csv / diebold_mariano.csv
+t5.medSS_F0.GBT,15.875499999999999,Table V medSS_F0,results_all.csv / diebold_mariano.csv
+t5.medSS_F1.GBT,28.029500000000002,Table V medSS_F1,results_all.csv / diebold_mariano.csv
+t5.medSS_F2.GBT,53.75300000000001,Table V medSS_F2,results_all.csv / diebold_mariano.csv
+t5.beats_clim_raw.GBT,58.0,Table V beats_clim_raw,results_all.csv / diebold_mariano.csv
+t5.mean_rank.Linear,5.016666666666667,Table V mean_rank,results_all.csv / diebold_mariano.csv
+t5.test_optimal.Linear,1.0,Table V test_optimal,results_all.csv / diebold_mariano.csv
+t5.selected.Linear,2.0,Table V selected,results_all.csv / diebold_mariano.csv
+t5.last.Linear,28.0,Table V last,results_all.csv / diebold_mariano.csv
+t5.medSS_F0.Linear,9.5345,Table V medSS_F0,results_all.csv / diebold_mariano.csv
+t5.medSS_F1.Linear,23.9305,Table V medSS_F1,results_all.csv / diebold_mariano.csv
+t5.medSS_F2.Linear,41.2955,Table V medSS_F2,results_all.csv / diebold_mariano.csv
+t5.beats_clim_raw.Linear,51.0,Table V beats_clim_raw,results_all.csv / diebold_mariano.csv
+t5.mean_rank.RF,1.6,Table V mean_rank,results_all.csv / diebold_mariano.csv
+t5.test_optimal.RF,30.0,Table V test_optimal,results_all.csv / diebold_mariano.csv
+t5.selected.RF,24.0,Table V selected,results_all.csv / diebold_mariano.csv
+t5.last.RF,0.0,Table V last,results_all.csv / diebold_mariano.csv
+t5.medSS_F0.RF,15.8835,Table V medSS_F0,results_all.csv / diebold_mariano.csv
+t5.medSS_F1.RF,29.023,Table V medSS_F1,results_all.csv / diebold_mariano.csv
+t5.medSS_F2.RF,53.911500000000004,Table V medSS_F2,results_all.csv / diebold_mariano.csv
+t5.beats_clim_raw.RF,58.0,Table V beats_clim_raw,results_all.csv / diebold_mariano.csv
+t5.mean_rank.SVM,3.4,Table V mean_rank,results_all.csv / diebold_mariano.csv
+t5.test_optimal.SVM,7.0,Table V test_optimal,results_all.csv / diebold_mariano.csv
+t5.selected.SVM,22.0,Table V selected,results_all.csv / diebold_mariano.csv
+t5.last.SVM,4.0,Table V last,results_all.csv / diebold_mariano.csv
+t5.medSS_F0.SVM,12.8965,Table V medSS_F0,results_all.csv / diebold_mariano.csv
+t5.medSS_F1.SVM,25.217500000000005,Table V medSS_F1,results_all.csv / diebold_mariano.csv
+t5.medSS_F2.SVM,50.4155,Table V medSS_F2,results_all.csv / diebold_mariano.csv
+t5.beats_clim_raw.SVM,54.0,Table V beats_clim_raw,results_all.csv / diebold_mariano.csv
+last.F0.Linear,10.0,cases ranked last,results_all.csv
+last.F0.CART,8.0,cases ranked last,results_all.csv
+last.F1.Linear,6.0,cases ranked last,results_all.csv
+last.F1.CART,13.0,cases ranked last,results_all.csv
+last.F2.Linear,12.0,cases ranked last,results_all.csv
+last.F2.CART,7.0,cases ranked last,results_all.csv
+range.flex.F0,3.9555000000000007,"median skill range, 4 flexible (pp)",results_all.csv
+range.all6.F0,7.627999999999998,"median skill range, 6 models (pp)",results_all.csv
+range.flex.F1,4.6195,"median skill range, 4 flexible (pp)",results_all.csv
+range.all6.F1,9.8155,"median skill range, 6 models (pp)",results_all.csv
+range.flex.F2,5.595000000000002,"median skill range, 4 flexible (pp)",results_all.csv
+range.all6.F2,10.2755,"median skill range, 6 models (pp)",results_all.csv
+oracle.runnerup.median,1.308879237804801,median RMSE gap optimal vs runner-up (% of RMSE),results_all.csv
+cv.spearman.median,0.8,median Spearman CV vs test RMSE,results_all.csv
+sel.eq.oracle,20.0,selected == test-optimal (cases),results_all.csv
+loss.median,0.6764999999999993,"cost of honest selection, median (pp)",results_all.csv
+loss.mean,1.452466666666667,"cost of honest selection, mean (pp)",results_all.csv
+loss.max,8.097,"cost of honest selection, max (pp)",results_all.csv
+loss.max.case,Cuiaba F0 2024,case of max loss,results_all.csv
+loss.max.selmodel,SVM,selected model in that case,results_all.csv
+loss.max.selrank,6.0,test rank of that model,results_all.csv
+ratio.all.F0,1.0152198261388428,"median test/CV RMSE, all 360",results_all.csv
+ratio.sel.F0,1.0225981634807915,"median test/CV RMSE, selected 60",results_all.csv
+ratio.all.F1,0.9964879029388732,"median test/CV RMSE, all 360",results_all.csv
+ratio.sel.F1,1.0181938410196958,"median test/CV RMSE, selected 60",results_all.csv
+ratio.all.F2,0.9549810060751369,"median test/CV RMSE, all 360",results_all.csv
+ratio.sel.F2,0.9675563019646174,"median test/CV RMSE, selected 60",results_all.csv
+recife.sdmin,1.0,Recife lowest daily SD in Table I (1 = true),data/raw
+recife.cloudmin,1.0,Recife lowest cloud in Table I (1 = true),data/raw
+dm.holm.clim.F0,11.0,significant after Holm (of 20),diebold_mariano.csv
+dm.holm.clim.F1,19.0,significant after Holm (of 20),diebold_mariano.csv
+dm.holm.clim.F2,20.0,significant after Holm (of 20),diebold_mariano.csv
+dm.holm.pers.F0,11.0,significant after Holm (of 20),diebold_mariano.csv
+dm.holm.pers.F1,19.0,significant after Holm (of 20),diebold_mariano.csv
+dm.holm.pers.F2,20.0,significant after Holm (of 20),diebold_mariano.csv
+dm.sets_differ,1.0,non-significant cases differ clim vs pers (1 = true),diebold_mariano.csv
+dm.f0.nonsig,Belo Horizonte 2024; Belo Horizonte 2025; Brasilia 2024; Brasilia 2025; Cuiaba 2024; Cuiaba 2025; Porto Alegre 2025; Recife 2024; Recife 2025,non-significant F0 cases vs clim,diebold_mariano.csv
+dm.f0.nonsig.nsites,5.0,sites with >=1 non-significant F0 year,diebold_mariano.csv
+dm.f1.nonsig,Cuiaba 2024,non-significant F1 cases vs clim,diebold_mariano.csv
+dm.cuiaba.F1.2024.pholm,0.06653,Holm p,diebold_mariano.csv
+pers.F1.min,10.816,"F1 skill vs persistence, min (%)",results_all.csv[is_selected]
+pers.F1.min.case,Cuiaba 2024,case,results_all.csv[is_selected]
+pers.F1.max,49.084,"F1 skill vs persistence, max (%)",results_all.csv[is_selected]
+pers.F1.max.case,Porto Alegre 2025,case,results_all.csv[is_selected]
+f0.R2.argmax.2024,Recife,site with highest F0 R2,results_all.csv[is_selected]
+f0.R2.argmax.2025,Recife,site with highest F0 R2,results_all.csv[is_selected]
+clim.rmse.Recife.2024,0.73675,climatology RMSE Recife 2024,results_all.csv
+clim.rmse.argmin.2024,Recife,site with lowest climatology RMSE 2024,results_all.csv
+compress.min,59.64019223676303,SD ratio min (%),daily_predictions.csv.gz
+compress.max,92.14262708673172,SD ratio max (%),daily_predictions.csv.gz
+dark.min,0.5919175675675676,darkest-decile error min,daily_predictions.csv.gz
+dark.max,1.9889048648648644,darkest-decile error max,daily_predictions.csv.gz
+dark.Manaus.2024,1.8129186486486486,darkest-decile error,daily_predictions.csv.gz
+compress.Manaus.2024,59.64019223676303,SD ratio (%),daily_predictions.csv.gz
+dark.Manaus.2025,1.4976645945945946,darkest-decile error,daily_predictions.csv.gz
+compress.Manaus.2025,64.33839220113501,SD ratio (%),daily_predictions.csv.gz
+dark.Fortaleza.2024,1.655990810810811,darkest-decile error,daily_predictions.csv.gz
+compress.Fortaleza.2024,71.91319285385468,SD ratio (%),daily_predictions.csv.gz
+dark.Fortaleza.2025,1.4576264864864863,darkest-decile error,daily_predictions.csv.gz
+compress.Fortaleza.2025,69.61982247270028,SD ratio (%),daily_predictions.csv.gz
+dark.Recife.2024,1.031217837837838,darkest-decile error,daily_predictions.csv.gz
+compress.Recife.2024,80.92581749203639,SD ratio (%),daily_predictions.csv.gz
+dark.Recife.2025,0.8181059459459458,darkest-decile error,daily_predictions.csv.gz
+compress.Recife.2025,81.65040539271287,SD ratio (%),daily_predictions.csv.gz
+dark.Brasilia.2024,1.5913875675675677,darkest-decile error,daily_predictions.csv.gz
+compress.Brasilia.2024,76.36886303378007,SD ratio (%),daily_predictions.csv.gz
+dark.Brasilia.2025,1.5877821621621622,darkest-decile error,daily_predictions.csv.gz
+compress.Brasilia.2025,83.09452839288168,SD ratio (%),daily_predictions.csv.gz
+dark.Cuiaba.2024,1.9889048648648644,darkest-decile error,daily_predictions.csv.gz
+compress.Cuiaba.2024,66.39352344255809,SD ratio (%),daily_predictions.csv.gz
+dark.Cuiaba.2025,1.898181891891892,darkest-decile error,daily_predictions.csv.gz
+compress.Cuiaba.2025,68.67808548984995,SD ratio (%),daily_predictions.csv.gz
+dark.Belo Horizonte.2024,1.5137921621621622,darkest-decile error,daily_predictions.csv.gz
+compress.Belo Horizonte.2024,69.73850484815975,SD ratio (%),daily_predictions.csv.gz
+dark.Belo Horizonte.2025,1.5450848648648652,darkest-decile error,daily_predictions.csv.gz
+compress.Belo Horizonte.2025,81.39425381606941,SD ratio (%),daily_predictions.csv.gz
+dark.Rio de Janeiro.2024,1.37585027027027,darkest-decile error,daily_predictions.csv.gz
+compress.Rio de Janeiro.2024,79.54621300532379,SD ratio (%),daily_predictions.csv.gz
+dark.Rio de Janeiro.2025,1.57395972972973,darkest-decile error,daily_predictions.csv.gz
+compress.Rio de Janeiro.2025,81.9007040518586,SD ratio (%),daily_predictions.csv.gz
+dark.Sao Paulo.2024,1.1159556756756752,darkest-decile error,daily_predictions.csv.gz
+compress.Sao Paulo.2024,84.92291792202765,SD ratio (%),daily_predictions.csv.gz
+dark.Sao Paulo.2025,1.2862783783783782,darkest-decile error,daily_predictions.csv.gz
+compress.Sao Paulo.2025,81.18059774975104,SD ratio (%),daily_predictions.csv.gz
+dark.Curitiba.2024,0.867082972972973,darkest-decile error,daily_predictions.csv.gz
+compress.Curitiba.2024,92.14262708673172,SD ratio (%),daily_predictions.csv.gz
+dark.Curitiba.2025,0.7829410810810811,darkest-decile error,daily_predictions.csv.gz
+compress.Curitiba.2025,91.37061931403245,SD ratio (%),daily_predictions.csv.gz
+dark.Porto Alegre.2024,0.6296662162162164,darkest-decile error,daily_predictions.csv.gz
+compress.Porto Alegre.2024,83.81936783441893,SD ratio (%),daily_predictions.csv.gz
+dark.Porto Alegre.2025,0.5919175675675676,darkest-decile error,daily_predictions.csv.gz
+compress.Porto Alegre.2025,86.75155725363594,SD ratio (%),daily_predictions.csv.gz
+dark.order.2024,"Cuiaba, Manaus, Fortaleza, Brasilia, Belo Horizonte, Rio de Janeiro, Sao Paulo, Recife, Curitiba, Porto Alegre","sites by darkest-decile error, descending",daily_predictions.csv.gz
+dark.order.2025,"Cuiaba, Brasilia, Rio de Janeiro, Belo Horizonte, Manaus, Fortaleza, Sao Paulo, Recife, Curitiba, Porto Alegre","sites by darkest-decile error, descending",daily_predictions.csv.gz
+mbe.pos.count,18.0,F1 MBE > 0 (of 20),results_all.csv[is_selected]
+mbe.max,0.56357,F1 MBE max,results_all.csv[is_selected]
+mbe.max.case,Sao Paulo 2025,case,results_all.csv[is_selected]
+mbe.neg.cases,Porto Alegre 2024; Porto Alegre 2025,F1 MBE <= 0,results_all.csv
+bshare.max,27.675134438645646,max MBE^2/MSE (%),results_all.csv[is_selected]
+bshare.top.min,17.783360209412454,min of site-years >= 17.5% (CW/SE/S),results_all.csv[is_selected]
+bshare.top.cases,Brasilia 2025; Cuiaba 2024; Belo Horizonte 2024; Sao Paulo 2024; Sao Paulo 2025; Curitiba 2024,site-years >= 17.5%,results_all.csv[is_selected]
+climmbe.min.ex,-0.1395,"clim MBE min, 19 site-years",results_all.csv
+climmbe.max.ex,0.17903,"clim MBE max, 19 site-years",results_all.csv
+climmbe.PoA.2024,0.44878,clim MBE PoA 2024,results_all.csv
+pearson.d_RH2M,-0.7385531540100486,"Pearson r(MBE, shift), n = 20",results_all + covariate_shift
+pearson.d_DTR,0.722732417123098,"Pearson r(MBE, shift), n = 20",results_all + covariate_shift
+pearson.d_T2M,0.6343029522943109,"Pearson r(MBE, shift), n = 20",results_all + covariate_shift
+pearson.d_ALLSKY_SFC_SW_DWN,0.09110055075353152,"Pearson r(MBE, shift), n = 20",results_all + covariate_shift
+pearson.d_CLOUD_AMT,-0.08814549785462081,"Pearson r(MBE, shift), n = 20",results_all + covariate_shift
+pearson.d_PRECTOTCORR,-0.49297062802164354,"Pearson r(MBE, shift), n = 20",results_all + covariate_shift
+shift24.T2M.min,0.8276,"2024 dT2M min, 5 sites",covariate_shift.csv
+shift24.T2M.max,1.7243,"2024 dT2M max, 5 sites",covariate_shift.csv
+shift24.RH.min,-7.6635,"2024 dRH min, 5 sites",covariate_shift.csv
+shift24.RH.max,-4.1741,"2024 dRH max, 5 sites",covariate_shift.csv
+shift24.H.absmax,0.1505,"2024 |dH| max, 5 sites",covariate_shift.csv
+shift24.PoA.RH,5.4646,2024 dRH PoA,covariate_shift.csv
+shift24.PoA.cloud,6.382,2024 dCLOUD PoA,covariate_shift.csv
+shift24.RH.wetter,Porto Alegre,sites with dRH > 0 in 2024,covariate_shift.csv
+flex24.pos,20.0,"flexible learners MBE > 0, 5 sites 2024 (of 20)",results_all.csv
+flex24.n,20.0,cases,results_all.csv
+flex24.min,0.16732,min MBE,results_all.csv
+flex24.max,0.59371,max MBE,results_all.csv
+shift25.RH.max,-5.4895,"2025 dRH max (least negative), 4 sites",covariate_shift.csv
+shift25.RH.min,-7.6532,"2025 dRH min, 4 sites",covariate_shift.csv
+shift25.DTR.min,0.8563,"2025 dDTR min, 4 sites",covariate_shift.csv
+shift25.DTR.max,1.3665,"2025 dDTR max, 4 sites",covariate_shift.csv
+mbe25.four.allpos,1.0,positive F1 MBE in 2025 at the 4 sites (1 = true),results_all.csv[is_selected]
+imp.precip.Manaus,68.99589408519455,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Manaus,1.2648251490459788,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Manaus,16.36010016906708,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Manaus,3.5224427015139765,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Manaus,3.1334612988928012,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Manaus,6.723276596285609,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.precip.Fortaleza,57.472288388318916,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Fortaleza,11.529155803964963,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Fortaleza,11.778607198454525,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Fortaleza,1.3222799482341465,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Fortaleza,15.78670967983945,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Fortaleza,2.1109589811879883,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.precip.Recife,33.94392109946012,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Recife,23.26500246312847,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Recife,4.472840238471051,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Recife,0.1839806166869414,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Recife,38.13425558225341,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Recife,0.0,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.precip.Brasilia,21.312037878917845,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Brasilia,1.831329021632842,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Brasilia,23.771251136539085,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Brasilia,2.4982415810330925,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Brasilia,48.67947024412002,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Brasilia,1.907670137757115,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.precip.Cuiaba,16.012463208241353,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Cuiaba,0.0,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Cuiaba,21.447295805739515,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Cuiaba,3.7458609271523176,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Cuiaba,58.078090507726266,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Cuiaba,0.7162895511405445,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.precip.Belo Horizonte,22.741727182266636,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Belo Horizonte,3.9866195244849996,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Belo Horizonte,14.88239154828192,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Belo Horizonte,3.6245845065949656,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Belo Horizonte,51.775665318739016,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Belo Horizonte,2.98901191963246,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.precip.Rio de Janeiro,25.890252471839137,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Rio de Janeiro,1.5977343544826705,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Rio de Janeiro,15.311916642415554,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Rio de Janeiro,9.18005209849028,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Rio de Janeiro,45.347335098341226,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Rio de Janeiro,2.6727093344311403,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.precip.Sao Paulo,18.27584198777055,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Sao Paulo,6.1255944870426084,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Sao Paulo,13.01368533436863,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Sao Paulo,7.618751819858292,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Sao Paulo,54.76773755216927,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Sao Paulo,0.1983888187906435,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.precip.Curitiba,7.7560219206580046,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Curitiba,30.2523058747235,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Curitiba,5.156555490277282,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Curitiba,3.8955076776879936,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Curitiba,52.29271205539877,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Curitiba,0.6468969812544343,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.precip.Porto Alegre,14.966556683283718,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.rh.Porto Alegre,16.49773159272675,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.dtr.Porto Alegre,9.717390524692465,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.t2m.Porto Alegre,0.886965175913639,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.Porto Alegre,57.14503460890148,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.wp.Porto Alegre,0.7863214144819424,importance share (%),grouped_permutation_importance_F1.csv (RF)
+imp.astro.CWSES.min,45.347335098341226,astro share min CW/SE/S,importance (RF)
+imp.astro.CWSES.max,58.078090507726266,astro share max CW/SE/S,importance (RF)
+imp.astro.CWSES.largest,1.0,astro largest at every CW/SE/S site (1 = true),importance (RF)
+imp.precip.CWSES2.min,16.012463208241353,"precip min, CW/SE/S excl. Curitiba/PoA",importance (RF)
+imp.precip.CWSES2.max,25.890252471839137,"precip max, CW/SE/S excl. Curitiba/PoA",importance (RF)
+imp.dtr.CWSES2.min,13.01368533436863,"DTR min, same sites",importance (RF)
+imp.dtr.CWSES2.max,23.771251136539085,"DTR max, same sites",importance (RF)
+imp.second_third_are_precip_dtr,1.0,2nd and 3rd groups are precip and DTR at those sites (1 = true),importance (RF)
+imp.dtr.max,23.771251136539085,max DTR share,importance (RF)
+imp.dtr.top2,"Brasilia, Cuiaba",sites with the two largest DTR shares,importance (RF)
+imp.minor.max,9.18005209849028,max share T2M or wind+pressure,importance (RF)
+bias.red.2024,35.045430869842,mean-bias reduction F1->F2 (%),results_all.csv[is_selected]
+bias.red.2025,54.60811543842048,mean-bias reduction F1->F2 (%),results_all.csv[is_selected]
+nrmse.F1.min,9.4186,F1 nRMSE min (%),results_all.csv[is_selected]
+nrmse.F1.max,24.72945,F1 nRMSE max (%),results_all.csv[is_selected]
+biaspct.min,5.956442842970669,"MBE / mean test H (%), F1 MBE >= 0.3",results_all + data/raw
+biaspct.max,12.137827382355542,"MBE / mean test H (%), F1 MBE >= 0.3",results_all + data/raw
+biaspct.mbe.min,0.30813,smallest MBE in that set,results_all.csv[is_selected]

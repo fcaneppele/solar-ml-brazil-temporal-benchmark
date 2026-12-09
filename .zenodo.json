@@ -1,7 +1,8 @@
 {
   "title": "Predictor information content vs. algorithm choice in ML estimation of daily solar energy: code, data and results (10 Brazilian cities, NASA/POWER 2020-2025)",
+  "version": "1.1.0",
   "upload_type": "software",
-  "description": "<p>Code, input data and results accompanying the manuscript <em>Predictor Information Content Versus Algorithm Choice in Machine Learning Estimation of Daily Solar Energy: A Temporally Validated Benchmark for Ten Brazilian Cities</em> (F. de L. Caneppele et al., submitted to IEEE Access, 2026).</p><p>Six regression models (linear, CART, SVR, random forest, gradient boosted trees, additive spline) and three nested predictor sets (meteorological; + astronomical; + satellite cloud amount) are evaluated for daily all-sky solar energy at ten Brazilian state capitals using NASA/POWER daily data. Training, tuning and model selection use 2020-2023 only; 2024 and 2025 are independent test years. Results are reported as skill against climatology and persistence with Diebold-Mariano tests (HAC variance, Holm correction), grouped permutation importance and covariate-shift diagnostics.</p><p>Funding: CNPq (Brazil), Grant 401718/2023-9. NASA/POWER data: NASA Langley Research Center POWER Project.</p>",
+  "description": "<p>Code, input data and results accompanying the manuscript <em>Predictor Information Content Versus Algorithm Choice in Machine Learning Estimation of Daily Solar Energy: A Temporally Validated Benchmark for Ten Brazilian Cities</em> (F. de L. Caneppele et al., submitted to IEEE Access, 2026).</p><p>Six regression models (linear, CART, SVR, random forest, gradient boosted trees, additive spline) and three nested predictor sets (meteorological; + astronomical; + satellite cloud amount) are evaluated for daily all-sky solar energy at ten Brazilian state capitals using NASA/POWER daily data. Training, tuning and model selection use 2020-2023 only; 2024 and 2025 are independent test years. Results are reported as skill against climatology and persistence with Diebold-Mariano tests (HAC variance, Holm correction), grouped permutation importance and covariate-shift diagnostics.</p><p>Version 1.1.0 adds the scripts that compute every number quoted in the paper (src/06_paper_statistics.py, src/07_selected_summary.py) and a download script with a consistency check (src/00_download_power_data.py); redraws Fig. 3 at 600 dpi at its printed width and fixes overlapping labels in Fig. 7; removes the legacy Colab notebook; and updates the author list. Models, data, result tables and conclusions are unchanged from version 1.0.0 (see CHANGELOG.md).</p><p>Funding: National Council for Scientific and Technological Development (CNPq), Brazil, Grant 401718/2023-9 (CNPq/MCTI Call No. 10/2023, Category A, Emerging Groups). NASA/POWER data: NASA Langley Research Center POWER Project.</p>",
   "creators": [
     {
       "name": "Caneppele, Fernando de Lima",
@@ -9,14 +10,9 @@
       "affiliation": "University of São Paulo (USP)"
     },
     {
-      "name": "Dal Pai, Alexandre",
-      "orcid": "0000-0002-1283-901X",
-      "affiliation": "São Paulo State University (UNESP)"
-    },
-    {
       "name": "Tieghi, Camila Piacitelli",
       "orcid": "0000-0001-8060-5373",
-      "affiliation": "University of São Paulo (USP)"
+      "affiliation": "Faculdade de Tecnologia de Botucatu (FATEC Botucatu)"
     },
     {
       "name": "Nogueira, Carlos Eduardo Camargo",
@@ -31,12 +27,12 @@
     {
       "name": "Frigo, Murilo Miceno",
       "orcid": "0000-0002-2499-7592",
-      "affiliation": "Federal Institute of Mato Grosso do Sul (IFMS)"
+      "affiliation": "Federal Institute of Education, Science and Technology of Mato Grosso do Sul (IFMS)"
     },
     {
       "name": "Calça, Marcus Vinícius Contes",
       "orcid": "0000-0002-5685-3980",
-      "affiliation": "SENAI-SP"
+      "affiliation": "SENAI São Paulo University Center"
     },
     {
       "name": "Malagueta, Diego Cunha",
@@ -46,7 +42,7 @@
     {
       "name": "Godinho, Emmanuel Zullo",
       "orcid": "0000-0001-5281-6608",
-      "affiliation": "University of São Paulo (USP)"
+      "affiliation": "Pontifical Catholic University of Rio de Janeiro (PUC-Rio)"
     }
   ],
   "keywords": [
@@ -63,5 +59,5 @@
   "license": "MIT",
   "language": "eng",
   "access_right": "open",
-  "notes": "Results and figures (results/) are licensed under CC BY 4.0. Input data from NASA/POWER (https://power.larc.nasa.gov), retrieved on 2026-10-07. Funding: National Council for Scientific and Technological Development (CNPq), Brazil, Grant 401718/2023-9 (CNPq/MCTI Call No. 10/2023, Category A, Emerging Groups)."
+  "notes": "Code (src/) under the MIT License; results and figures (results/) under CC BY 4.0. Input data from NASA/POWER (https://power.larc.nasa.gov), retrieved on 2026-10-07; a re-download on 2026-12-09 (POWER API v2.10.5) was identical. Funding: National Council for Scientific and Technological Development (CNPq), Brazil, Grant 401718/2023-9 (CNPq/MCTI Call No. 10/2023, Category A, Emerging Groups)."
 }
