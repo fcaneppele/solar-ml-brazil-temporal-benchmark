@@ -1,10 +1,12 @@
 # Predictor information content vs. algorithm choice in ML estimation of daily solar energy — Brazil, 10 cities
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23710564.svg)](https://doi.org/10.5281/zenodo.23710564)
 
 Code, data and results accompanying the manuscript
 
 > F. de L. Caneppele, C. P. Tieghi, C. E. C. Nogueira, J. A. C. Siqueira, M. M. Frigo, M. V. C. Calça, D. C. Malagueta, and E. Z. Godinho, "Predictor Information Content Versus Algorithm Choice in Machine Learning Estimation of Daily Solar Energy: A Temporally Validated Benchmark for Ten Brazilian Cities," submitted to *IEEE Access*, 2026.
+
+The DOI above (10.5281/zenodo.23710564) always resolves to the latest version of this archive. Version 1.0.0 is 10.5281/zenodo.23710565; each later version receives its own DOI on Zenodo.
 
 The study benchmarks six regression models across three nested predictor sets for daily all-sky solar energy at ten Brazilian state capitals, using NASA/POWER data:
 
@@ -16,27 +18,30 @@ The study benchmarks six regression models across three nested predictor sets fo
 ## Repository structure
 
 ```
-data/raw/                     NASA/POWER daily point data, 10 cities, 2020-01-01 to 2025-12-31 (retrieved 2026-10-07)
-src/00_download_power.py      (optional) re-download the data from the POWER API
-src/01_run_pipeline.py        training, tuning, ex-ante selection, test metrics, DM tests, importance, shift diagnostics
-src/02_make_result_figures.py Figs. 2, 4, 5, 6, 7, 8 and supplementary Figs. S1–S2
-src/03_make_map.py            Fig. 1 (downloads Natural Earth boundaries on first run)
-src/04_make_workflow_figure.py Fig. 3
-src/05_make_supplementary.py  supplementary workbook (Tables S1–S5)
-src/06_paper_statistics.py    summary statistics quoted in the text (writes results/tables/paper_statistics.txt)
-results/tables/               all result tables (CSV) and daily predictions (CSV.gz)
-results/figures/              all figures (PNG, 600 dpi)
-results/supplementary/        Supplementary_Tables_S1-S5.xlsx
-legacy/                       first (Colab) version of the pipeline, kept for transparency
+data/raw/                       NASA/POWER daily point data, 10 cities, 2020-01-01 to 2025-12-31 (retrieved 2026-10-07)
+src/00_download_power_data.py   (optional) re-download the data from the POWER API; --check compares with data/raw/
+src/01_run_pipeline.py          training, tuning, ex-ante selection, test metrics, DM tests, importance, shift diagnostics
+src/02_make_result_figures.py   Figs. 2, 4, 5, 6, 7, 8 and supplementary Figs. S1–S2
+src/03_make_map.py              Fig. 1 (downloads Natural Earth boundaries on first run)
+src/04_make_workflow_figure.py  Fig. 3
+src/05_make_supplementary.py    supplementary workbook (Tables S1–S5)
+src/06_paper_statistics.py      every number quoted in the text, tables and captions (paper_statistics.txt, paper_numbers.csv)
+src/07_selected_summary.py      selected model per site, predictor set and test year (selected_summary.csv, Table IV)
+results/tables/                 all result tables (CSV) and daily predictions (CSV.gz)
+results/figures/                all figures (PNG, 600 dpi)
+results/supplementary/          Supplementary_Tables_S1-S5.xlsx
 ```
+
+The legacy Colab notebook of the first version of the pipeline (random hold-out era, not used in the paper) was removed in v1.1.0; it remains available in version 1.0.0 (`legacy/`).
 
 ## Reproducing the results
 
-Requires Python ≥ 3.10.
+Requires Python ≥ 3.10. The versions used for the v1.1.0 verification are pinned in `requirements-lock.txt`.
 
 ```bash
-pip install -r requirements.txt
-python src/01_run_pipeline.py          # ~15–20 min on 2 CPU cores
+pip install -r requirements.txt        # or: pip install -r requirements-lock.txt
+python src/01_run_pipeline.py          # ~15–20 min on 2 CPU cores (~9 min on 8)
+python src/07_selected_summary.py
 python src/02_make_result_figures.py
 python src/03_make_map.py
 python src/04_make_workflow_figure.py
@@ -44,14 +49,30 @@ python src/05_make_supplementary.py
 python src/06_paper_statistics.py
 ```
 
-All scripts use paths relative to the repository root, so they can be run from any folder. The random seed is fixed at 42. Because tree ensembles are built in parallel, a re-execution can differ from the stored results by a few thousandths of kWh·m⁻²·day⁻¹ in RMSE. Conclusions are unaffected.
+All scripts use paths relative to the repository root, so they can be run from any folder. The random seed is fixed at 42. The pipeline is deterministic: two independent executions in clean environments reproduced every cell of the stored result tables at the published precision (five decimals), and the daily predictions of two runs differed by less than 10⁻¹⁴ kWh·m⁻²·day⁻¹ (floating-point summation order in the random forest).
+
+The PNG files in `results/figures/` are the files printed in the paper. Re-running the figure scripts on another platform reproduces the same content; text placement may differ by a few pixels because font rasterization depends on the platform.
+
+### Correspondence between figure files and the paper
+
+| File | Paper |
+|---|---|
+| `Fig1_study_area.png` | Fig. 1 |
+| `Fig2_correlation.png` | Fig. 2 |
+| `Fig3_workflow.png` | Fig. 3 |
+| `Fig4_R2_heatmap_2024.png` | Fig. 4 |
+| `Fig5_skill.png` | Fig. 5 |
+| `Fig6_timeseries_F1_2024.png` | Fig. 6 |
+| `Fig7_shift_bias.png` | Fig. 7 |
+| `Fig8_importance.png` | Fig. 8 |
+| `FigS1_R2_heatmap_2025.png`, `FigS2_timeseries_F1_2025.png` | Figs. S1 and S2 (supplementary) |
 
 ## Data
 
 - **Source:** NASA Langley Research Center POWER Project, daily point API, Renewable Energy community, local solar time (https://power.larc.nasa.gov).
 - **Target:** `ALLSKY_SFC_SW_DWN`, in kWh·m⁻²·day⁻¹.
 - **Predictors:** `T2M`, `T2M_MAX`, `T2M_MIN`, `RH2M`, `WS2M`, `PS`, `PRECTOTCORR`, `TOA_SW_DWN` and `CLOUD_AMT`.
-- **Snapshot:** the files in `data/raw/` are the exact inputs used in the paper. POWER products may be reprocessed, so a fresh download (`src/00_download_power.py --force`) can differ slightly.
+- **Snapshot:** the files in `data/raw/` are the exact inputs used in the paper (retrieved on 2026-10-07). POWER products may be reprocessed, so a fresh download can differ. `python src/00_download_power_data.py --check DIR` downloads the data to `DIR` and reports the largest difference per variable; a check on 2026-12-09 (POWER API v2.10.5) returned files identical to the snapshot.
 
 | City | Region | Lat (°) | Lon (°) |
 |---|---|---|---|
@@ -70,11 +91,13 @@ All scripts use paths relative to the repository root, so they can be run from a
 
 | File | Content |
 |---|---|
-| `results/tables/results_all.csv` | MAE, RMSE, nRMSE, MBE, R² and skill vs. climatology/persistence for all 360 runs (10 sites × 3 predictor sets × 6 models × 2 test years). `is_selected` marks the ex-ante selected model and `is_oracle` the test-optimal one. |
+| `results/tables/results_all.csv` | MAE, RMSE, nRMSE, MBE, R² and skill vs. climatology/persistence for all 360 runs (10 sites × 3 predictor sets × 6 models × 2 test years). `is_selected` marks the ex-ante selected model and `is_oracle` the test-optimal one. The SVR model is labelled `SVM` in the CSV files. |
+| `results/tables/selected_summary.csv` | The 60 ex-ante selected models with Holm-adjusted significance against climatology (`sig_c`, `ph_c`) and persistence (`sig_p`, `ph_p`). |
 | `results/tables/diebold_mariano.csv` | DM tests of every model vs. climatology and persistence, with Holm-adjusted p-values for the selected models. |
 | `results/tables/grouped_permutation_importance_F1.csv` | Grouped permutation importance (RF and selected F1 model). |
 | `results/tables/covariate_shift.csv` | Test-minus-training means of target and predictors. |
 | `results/tables/daily_predictions.csv.gz` | Daily estimates of every model, observations (`_obs`), climatology (`_clim`) and persistence (`_pers`) for the test years. |
+| `results/tables/paper_numbers.csv` | Every quantity quoted in the paper, at full precision, with its source. |
 
 ## Citation
 
@@ -86,13 +109,13 @@ National Council for Scientific and Technological Development (CNPq), Brazil —
 
 ## License
 
-- **Code** (`src/`, `legacy/`): MIT License (see `LICENSE`).
-- **Results and figures** (`results/`): Creative Commons Attribution 4.0 International (CC BY 4.0).
+- **Code** (`src/`): MIT License (see `LICENSE`).
+- **Results and figures** (`results/`): Creative Commons Attribution 4.0 International (CC BY 4.0) (see `results/LICENSE`).
 - **NASA/POWER data** (`data/raw/`): redistributed under NASA's open data policy; please also acknowledge the POWER Project.
 
 ## Authors
 
-Fernando de Lima Caneppele (USP, corresponding), Camila Piacitelli Tieghi (FATEC Botucatu), Carlos Eduardo Camargo Nogueira (UNIOESTE), Jair Antonio Cruz Siqueira (UNIOESTE), Murilo Miceno Frigo (IFMS), Marcus Vinícius Contes Calça (SENAI-SP), Diego Cunha Malagueta (UFRJ) and Emmanuel Zullo Godinho (PUC-Rio).
+Fernando de Lima Caneppele (USP, corresponding), Camila Piacitelli Tieghi (FATEC Botucatu), Carlos Eduardo Camargo Nogueira (UNIOESTE), Jair Antonio Cruz Siqueira (UNIOESTE), Murilo Miceno Frigo (IFMS), Marcus Vinícius Contes Calça (SENAI São Paulo University Center), Diego Cunha Malagueta (UFRJ) and Emmanuel Zullo Godinho (PUC-Rio).
 
 ## Contact
 

@@ -14,7 +14,7 @@ Changes relative to S2_pipeline_revisado.ipynb (v1):
      and of the target, per city and test year.
 Data: the NASA/POWER daily CSVs in data/raw/ (retrieved 2026-10-07 with src/00_download_power.py).
 Outputs: results/tables/*.csv and results/tables/daily_predictions.csv.gz
-Runtime: about 15-20 min on a 2-core machine.
+Runtime: about 15-20 min on a 2-core machine (about 9 min on 8 cores).
 """
 import os, json, sys, time, warnings
 from pathlib import Path
@@ -269,7 +269,8 @@ def main():
     for (city, fs, model, ty), ser in preds.items():
         pr.append(pd.DataFrame({"date": ser.index, "City": city, "FeatureSet": fs, "Model": model,
                                 "TestYear": ty, "value": ser.values}))
-    pd.concat(pr).to_csv(f"{OUT}/daily_predictions.csv.gz", index=False, float_format="%.5f")
+    pd.concat(pr).to_csv(f"{OUT}/daily_predictions.csv.gz", index=False, float_format="%.5f",
+                         compression={"method": "gzip", "mtime": 0})  # v1.1.0: byte-reproducible archive
     print(f"DONE in {time.time() - t0:.0f}s")
 
 
