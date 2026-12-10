@@ -36,7 +36,7 @@ The legacy Colab notebook of the first version of the pipeline (random hold-out 
 
 ## Reproducing the results
 
-Requires Python ≥ 3.10. The versions used for the v1.1.0/v1.1.1 verification are pinned in `requirements-lock.txt`.
+Requires Python ≥ 3.10. The versions used for the v1.1.0–v1.1.2 verification are pinned in `requirements-lock.txt`.
 
 ```bash
 pip install -r requirements.txt        # or: pip install -r requirements-lock.txt

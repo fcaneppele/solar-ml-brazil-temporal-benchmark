@@ -1,5 +1,6 @@
 """Build the supplementary workbook (Tables S1-S5) from results/tables.
-v1.1.0: README texts identical to the workbook submitted with the paper."""
+v1.1.0: README texts identical to the workbook submitted with the paper.
+v1.1.2: the site column of S5_spearman_train is headed "City" (was "Unnamed: 0")."""
 from pathlib import Path
 import os
 import pandas as pd
@@ -13,7 +14,7 @@ r = pd.read_csv(f"{T}/results_all.csv").replace({"Model": ren, "Selected": ren, 
 dm = pd.read_csv(f"{T}/diebold_mariano.csv").replace({"Model": ren})
 imp = pd.read_csv(f"{T}/grouped_permutation_importance_F1.csv").replace({"Model": ren})
 sh = pd.read_csv(f"{T}/covariate_shift.csv")
-sp = pd.read_csv(f"{T}/spearman_train_2020_2023.csv")
+sp = pd.read_csv(f"{T}/spearman_train_2020_2023.csv").rename(columns={"Unnamed: 0": "City"})  # v1.1.2: header of the site column
 readme = pd.DataFrame({
     "Sheet": ["S1_all_results", "S2_DM_tests", "S3_grouped_importance", "S4_covariate_shift", "S5_spearman_train"],
     "Content": [
