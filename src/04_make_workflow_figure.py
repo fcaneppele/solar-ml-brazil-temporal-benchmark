@@ -38,28 +38,29 @@ def arrow(x0, y0, x1, y1):
     ax.annotate("", (x1, y1), (x0, y0), arrowprops=dict(arrowstyle="-|>", lw=0.9, color="#333333"))
 
 
-box(0.8, 5.5, 19.6, 35.5, "NASA/POWER",
+box(0.8, 5.5, 19.6, 35.5, "NASA POWER",
     "Daily point data,\nRE community\n10 cities, 2020–2025\n\nTarget:\nALLSKY_SFC_SW_DWN\n(kWh m$^{-2}$ day$^{-1}$)\n\n"
     "Predictors: T2M,\nT2M_MAX, T2M_MIN,\nRH2M, WS2M, PS,\nPRECTOTCORR,\nTOA_SW_DWN, CLOUD_AMT", C["data"])
-box(23.6, 5.5, 18.4, 35.5, "Predictor sets",
-    "F0  meteorological\nT2M, RH2M, WS2M, PS,\nPRECTOTCORR\n\nF1  F0 + astronomical\n+ TOA_SW_DWN, DTR,\n"
-    "sin/cos(day of year)\n\nF2  F1 + CLOUD_AMT\n(upper-bound scenario)", C["feat"])
+box(23.4, 5.5, 18.8, 35.5, "Predictor sets",
+    "F0: meteorological\nT2M, RH2M, WS2M, PS,\nPRECTOTCORR\n\nF1: + astronomical + DTR\nTOA_SW_DWN, DTR,\n"
+    "sin/cos(day of year)\n\nF2: + cloud amount\nCLOUD_AMT\n(upper-bound scenario)", C["feat"])
 box(45.2, 23.5, 24.4, 17.5, "Training 2020–2023",
-    "Linear, CART, SVR, RF, GBT, GAM\nGrid search with TimeSeriesSplit\n(4 folds); ex-ante model\n"
+    "n = 1461 days\nLinear, CART, SVR, RF, GBT, GAM\nGrid search with TimeSeriesSplit\n(4 folds); ex-ante model\n"
     "selection by cross-validated RMSE", C["model"])
 box(45.2, 5.5, 24.4, 13.5, "Independent test years",
     "2024 (n = 366)   2025 (n = 365)\nno refitting, no tuning\non test data", C["model"])
 box(72.8, 5.5, 26.4, 35.5, "Evaluation",
     "MAE, RMSE, nRMSE, MBE, R$^2$\n\nReferences:\nsmoothed climatology\n(training years)\npersistence (previous day)\n\n"
-    "Skill = 1 − RMSE / RMSE$_{ref}$\n\nDiebold–Mariano test\n(HAC variance, HLN, Holm)\n\n"
-    "Grouped permutation importance\nCovariate-shift diagnostics", C["eval"])
-arrow(20.9, 23.25, 23.1, 23.25)
-arrow(42.5, 32.0, 44.7, 32.0)
-arrow(42.5, 12.0, 44.7, 12.0)
+    "Skill = 1 − RMSE / RMSE$_\\mathrm{ref}$\n\nDiebold–Mariano test\n(HAC variance, HLN, Holm)\n\n"
+    "Variance decomposition (η²)\nGrouped permutation importance\nCovariate-shift diagnostics", C["eval"])
+arrow(20.9, 23.25, 22.9, 23.25)
+arrow(42.7, 32.0, 44.7, 32.0)
+arrow(42.7, 12.0, 44.7, 12.0)
 arrow(57.4, 23.0, 57.4, 19.6)
+ax.text(58.4, 21.3, "frozen models", ha="left", va="center", fontsize=6.2, style="italic", color="#333333")
 arrow(70.1, 12.0, 72.3, 12.0)
 arrow(70.1, 32.0, 72.3, 32.0)
-ax.text(50, 1.3, "Strict chronological separation: no information from 2024–2025 enters training, tuning or model selection.",
+ax.text(50, 1.3, "Strict chronological separation: no information from 2024–2025 enters training, tuning, or model selection.",
         ha="center", fontsize=FN, style="italic", color="#333333")
 
 # check: every text block lies inside its box, with a margin of 0.3 data units

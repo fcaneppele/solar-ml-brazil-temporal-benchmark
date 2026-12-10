@@ -1,5 +1,34 @@
 # Changelog
 
+## v1.1.2 (2026-12-09)
+
+Figures and one column header only. Models, input data, result tables and every plotted value are unchanged
+from v1.1.1 (all result tables compared cell by cell; the supplementary workbook differs in one header cell).
+Changes made in the S2 manuscript revisions R5 and R6 (2026-12-09).
+
+### Changed
+- `src/02_make_result_figures.py`:
+  - F1 legend/label "F1: + astronomical" → "F1: + astronomical + DTR" (Figs. 4, 5 and S1).
+  - Fig. 5 is saved with the dpi that keeps it at ≥ 600 dpi at the printed width of 6.85 in.
+  - Fig. 7: all text ≥ 6 pt at print size. Cities are labeled with 3-letter codes (key in the caption). Labels are placed by a deterministic search that is checked before saving: no overlap with other labels, markers, the fitted line, the zero lines, the Pearson annotation or the frame. Leader lines are added where needed. The minus sign is now typographic. Data, axes, limits and width are unchanged.
+- `src/04_make_workflow_figure.py` (Fig. 3):
+  - Title "NASA POWER".
+  - Predictor-set box lists the DTR in F1 and labels F2 as the upper-bound scenario.
+  - The training box gives n = 1461 days.
+  - "Variance decomposition (η²)" added to the evaluation box.
+  - "RMSE_ref" subscript.
+  - All text ≥ 6 pt at print size.
+- `src/02_make_result_figures.py` (consolidation of the R5 review, 2026-12-09), for grayscale printing and color-vision deficiency. Same data, layout and pixel size, saved at ≥ 600 dpi as before.
+  - Figs. 4 and S1: the red frame around the model selected ex ante gets a white outline (path effect). Frame position and line width are unchanged.
+  - Fig. 5: non-significant bars (DM, Holm 5%) get a dark-gray hatch and a thin outline instead of white; the fill keeps its 0.55 transparency. The legend patch is changed the same way.
+- `src/02_make_result_figures.py` (R6, 2026-12-09): Figs. 4 and S1 cell numbers enlarged from 5.2 to 6.05 pt
+  (≥ 6 pt at the printed width of 6.85 in). Layout, colors, frames and pixel size (4128 × 1758) are unchanged; the
+  script now checks before saving that every number fits inside its cell, clear of the frame outline. The single
+  negative value (Cuiabá, F0, SVR, 2024: -0.01) keeps the hyphen-minus, because the wider typographic minus does
+  not fit inside the frame at this size.
+- `src/05_make_supplementary.py` (R6): the site column of sheet `S5_spearman_train` is headed "City" (was
+  "Unnamed: 0"). No value changes.
+
 ## v1.1.1 (2026-12)
 
 Models, input data and result tables are unchanged from v1.1.0. Only Fig. 1 changes (labels).
